@@ -17,9 +17,13 @@ CHANNELS = {
     "seeallochnaya": "ai_nlp",
 }
 
-POSTS_PER_CHANNEL = 50
+POSTS_PER_CHANNEL = 10
 
-OUTPUT_FILE = Path(__file__).parent / "posts.jsonl"
+MIN_DATE = "2026-10-15"
+
+DATA_DIR = Path(__file__).parent
+BASE_FILE = DATA_DIR / "posts.jsonl"
+OUTPUT_FILE = DATA_DIR / "posts_additional.jsonl"
 
 HEADERS = {
     "User-Agent": (
@@ -29,6 +33,31 @@ HEADERS = {
     )
 }
 
+def normalize_text(text: str) -> str:
+    return " ".join(text.split()).casefold()
+
+def load_existing_data():
+    existing_texts = set()
+    next_indices = {channel: 1 for channel in CHANNELS}
+
+    with BASE_FILE.open(encoding="utf-8") as file:
+        for line in file:
+            if not line.strip():
+                continue
+
+            post = json.loads(line)
+
+            existing_texts.add(normalize_text(post["text"]))
+
+            channel = post["channel"]
+            post_number = int(post["id"].rsplit("_", 1)[1])
+
+            next_indices[channel] = max(
+                next_indices[channel],
+                post_number + 1
+            )
+
+    return existing_texts, next_indices
 
 def parse_page(channel: str, before: int | None = None):
     url = f"https://t.me/s/{channel}"
@@ -114,6 +143,8 @@ def collect_channel(
     channel: str,
     topic: str,
     limit: int,
+    existing_texts: set,
+    start_index: int,
 ):
     result = []
     seen_ids = set()
@@ -158,7 +189,17 @@ def collect_channel(
 
             seen_ids.add(telegram_id)
 
-            index = len(result) + 1
+            if post["date"] <= MIN_DATE:
+                continue
+
+            normalized = normalize_text(post["text"])
+
+            if normalized in existing_texts:
+                continue
+
+            existing_texts.add(normalized)
+
+            index = start_index + len(result)
 
             result.append(
                 {
@@ -174,6 +215,10 @@ def collect_channel(
 
             if len(result) >= limit:
                 break
+
+        # Останавливаем сбор, если вся страница старше нужной даты
+        if all(post["date"] <= MIN_DATE for post in page_posts):
+            break
 
         # Идём дальше назад по истории канала
         smallest_id = min(
@@ -195,6 +240,11 @@ def collect_channel(
 def main():
     all_posts = []
 
+    existing_texts, next_indices = load_existing_data()
+
+    print(f"Старых постов: {len(existing_texts)}")
+    print(f"Дата отсечения: {MIN_DATE}")
+
     for channel, topic in CHANNELS.items():
         print()
         print(f"=== {channel} ===")
@@ -203,6 +253,8 @@ def main():
             channel=channel,
             topic=topic,
             limit=POSTS_PER_CHANNEL,
+            existing_texts=existing_texts,
+            start_index=next_indices[channel],
         )
 
         all_posts.extend(posts)
