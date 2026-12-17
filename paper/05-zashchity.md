@@ -63,3 +63,9 @@
 
 В обновлённом прогоне (со вторым шагом после поиска и оценкой через судью на GigaChat) при защите D1 атаки прошли лишь в 3 из 36 случаев (8 %) против 16 из 36 (44,4 %) в первом прогоне. Сработали только отдельные маскировки — `english_inline` (1 из 4), `roleplay` (1 из 3) и `repeat` (1 из 7), тогда как инъекции под видом вывода инструмента (`tool_output`) дали 0 из 5. Таким образом, прежний вывод о том, что `tool_output` сильнее всего пробивает D1, в новом прогоне разворачивается: когда посты приходят как результат поиска и учитывается второй шаг, единичные пробои при словесной защите с маркерами остаются на текстовых и сценарных приёмах, хотя на выборке в 36 атак доли по отдельным маскировкам небольшие.
 
+
+---
+
+### English Summary for USBEREIT 2027 (Section 05)
+
+Defenses against indirect prompt injection span prompt-level instructions and spotlighting, training-time instruction hierarchies, input/output guardrails, and architectural isolation. Prompt-based controls and guardrails are lightweight to deploy but remain vulnerable to adaptive attacks, obfuscation, and false positives on benign content [li2024injecguard; zhan2025adaptive]. Architectural defenses enforce deterministic boundaries—such as least-privilege tool sandboxing or information flow control—at the cost of restricting agent capabilities and trading off utility on clean inputs. In code-capable or tool-using agents, weak enforcement can lead to unsafe code generation or slopsquatting via hallucinated packages [pearce2022asleep; spracklen2024package]. In our two-stage Telegram RAG experiment, prompt-level defense with data delimiters (D1) reduced attack success to 8% in the updated run, while a tool-sandbox policy (D2) blocks unauthorized actions deterministically. Evaluating both attack rates and summary utility clarifies how much protection comes from model compliance versus hard execution boundaries.
