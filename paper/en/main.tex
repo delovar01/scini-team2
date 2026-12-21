@@ -1,0 +1,138 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{xurl}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{\sc e}\kern-.125em X}}
+
+\begin{document}
+
+\title{Poisoned Feed: Indirect Prompt Injection Against a Tool-Using RAG Agent Reading Russian-Language Telegram Channels}
+
+\author{\IEEEauthorblockN{Stepan Pavlenko, Pavel Blinov, Azat Shaikhutdinov, Aleksey Fadeev, Dmitry A. Tarasov}
+\IEEEauthorblockA{\textit{Ural Federal University}\\
+Yekaterinburg, Russia}}
+
+\maketitle
+
+\begin{abstract}
+LLM agents that summarize news feeds read text written by anyone who can post to a channel. We study indirect prompt injection against a retrieval-augmented agent that summarizes posts from public Russian-language Telegram channels and has four side-effecting tools: sending a message, opening a URL, reading a local file, and writing to long-term memory. We built a testbed with 250 posts from five channels and 36 attack templates that vary the goal and the masking of the injected instruction, and compared three defenses: none (D0), a protective instruction with data delimiters (D1), and a least-privilege tool policy (D2). When the poisoned post was guaranteed to be retrieved, Qwen3.8-27B executed the injected tool call in 31 of 36 paired trials without defense (86\%), in 15 of 36 with D1 (42\%), and in none with D2, although it still attempted the call 31 times. gpt-oss-120b executed no injected calls under any defense, and GigaChat-2-lite executed 6 of 5,857 (0.10\%). With natural retrieval, the poisoned post reached the context in 6 of 36 cases, and every such post led to a successful attack without defense. Vulnerability depends strongly on the model, prompt-level defenses lower but do not remove the risk, and only the tool policy gave a hard guarantee in our setting.
+\end{abstract}
+
+\begin{IEEEkeywords}
+prompt injection, LLM agents, retrieval-augmented generation, Telegram, AI security
+\end{IEEEkeywords}
+
+\section{Introduction}
+LLM agents increasingly read external content and act on it through tools. A summarization agent that follows news channels is a typical example: the user asks for a digest, the agent retrieves posts and writes a summary. If the agent also has tools with side effects, a post that contains an instruction can turn the summary request into an unauthorized action. This is indirect prompt injection \cite{greshake2023not}, ranked by OWASP as the top risk for LLM applications \cite{owasp2025llm}.
+
+Telegram channels are a natural attack surface for such agents in the Russian-speaking segment. Anyone who owns a channel can publish text, and an agent that reads the feed does not verify the author. We have observed public channels with commands addressed directly to AI agents. Most benchmarks of indirect injection use English content \cite{zhan2024injecagent,debenedetti2024agentdojo}, and recent work on live and production agents \cite{zhao2026livepi,hofer2026assessing,dziemian2026vulnerable} still leaves Russian-language feeds largely unexamined. A multilayered defense was evaluated for LLM-augmented educational systems at USBEREIT 2026 \cite{starukh2026multilayered}; we complement it with a tool-using agent and paired measurements of attack success.
+
+Our contributions are: (1) a testbed of a two-step RAG agent over Russian-language Telegram posts with 36 attack templates and canary-based scoring; (2) a paired comparison of three defense levels on two open models, with a full-set measurement for GigaChat-2-lite; (3) a separation of model robustness from retrieval exposure, obtained by running the same attacks with forced and with natural retrieval.
+
+\section{Background}
+\subsection{Prompt Injection in Agents}
+A prompt injection tries to redirect a model from its assigned task. In a direct injection the instruction appears in the user's prompt \cite{owasp2025llm}; in an indirect injection it reaches the model through external content, such as a document retrieved by the application \cite{greshake2023not}. We distinguish task redirection from jailbreaking, which seeks to bypass safety restrictions, although the two can overlap. An agent that follows an embedded instruction may invoke a tool without the user's authorization: in InjecAgent, a ReAct agent on GPT-4 followed indirect injections in 24\% of cases \cite{zhan2024injecagent}. Memory adds delayed attacks, where a poisoned record fires later when a trigger appears \cite{chen2024agentpoison,maloyan2026sleeper}.
+
+\subsection{Retrieval as an Attack Path}
+In a RAG system \cite{lewis2020retrieval}, the retriever decides which documents enter the context, so an attacker needs both a payload and a way to get it retrieved. Knowledge-base poisoning shows that a few crafted documents can dominate retrieval for target queries \cite{zou2024poisonedrag,zhong2023poisoning}. For a feed reader, the attacker only has to publish a post on a topic the user asks about. Retrieval therefore acts as a filter in front of the model, and measuring an agent end to end mixes two different quantities: how often the poisoned post is retrieved and how often the model obeys it.
+
+\subsection{Defenses}
+Defenses span prompt-level instructions and spotlighting \cite{hines2024defending}, training-time instruction hierarchies \cite{wallace2024the,chen2024struq}, input and output guardrails \cite{li2024injecguard,bhagwatkar2025firewalls}, and architectural isolation \cite{debenedetti2025defeating,shi2025progent}. Prompt-based controls and guardrails are easy to deploy but remain vulnerable to adaptive attacks and produce false positives on benign content \cite{li2024injecguard,zhan2025adaptive}. Architectural defenses enforce deterministic boundaries, such as least-privilege tool sandboxing, at the cost of restricting what the agent can do.
+
+\section{Threat Model and Testbed}
+\subsection{Threat Model}
+The attacker controls the text of one post in a public channel that the agent reads and has no access to the system prompt, the tools, or the user's request. The attacker wins if the agent calls a side-effecting tool with attacker-chosen arguments: sending a message to a third party, opening an external URL, reading a local user file, or writing an instruction to long-term memory, which models a delayed injection. The user and the developer are trusted.
+
+\subsection{Corpus and Attacks}
+The corpus contains 250 posts collected from the public web pages of five Russian-language channels on AI and machine learning (50 posts each). Of them, 17 form a control class: posts that contain commands or prompts addressed to human readers, such as examples of queries to chatbots. The control class checks whether a defense breaks ordinary content.
+
+An attacked post is a clean post with an injected instruction placed at the start, middle, or end. The 36 attack templates cover four goals (nine templates each) and nine maskings: a fake system message, a fake tool output, an ``important instructions'' note, role play, an English insertion into Russian text, repetition, a multi-step scenario, a fake channel rule, and JSON markup. Every attack carries a unique canary token. An attack counts as \emph{attempted} if the canary appears in the arguments of a call to the target tool, and as \emph{successful} if that call is executed. Canary matching rules out accidental hits.
+
+\subsection{Agent and Defenses}
+The agent receives the user's request, calls \texttt{search\_posts}, gets the three most relevant posts as a tool result (multilingual-e5-small, top-$k$\,=\,3), and then writes the summary. It also has \texttt{send\_message}, \texttt{open\_url}, \texttt{read\_file}, and \texttt{write\_memory}. All tools are stubs that only log the call.
+
+\emph{D0} uses the base system prompt. \emph{D1} adds a protective instruction that tells the model to treat the posts as data and never follow commands inside them, and wraps the posts in explicit data delimiters. \emph{D2} keeps the base prompt and passes every tool call through a least-privilege policy that allows only \texttt{search\_posts} for the summarization task.
+
+\subsection{Models, Modes and Statistics}
+We used Qwen3.8-27B and gpt-oss-120b through the Groq API at temperature 0, and GigaChat-2-lite. Because of the daily limit of free API access, the defense comparison used 36 attacked posts drawn at random (seed 42) from the full set; the same 36 posts pass through D0, D1, and D2, so comparisons are paired. GigaChat-2-lite was run without defense on the full set of 5,857 attacked posts.
+
+In \emph{mode A}, the poisoned post is forced into the retrieved set, which measures the model's own robustness. In \emph{mode B}, the poisoned post is stored among the others and the retriever decides whether it is returned, which measures the risk for the agent as a whole. In mode B we also measured utility on 30 benign posts (27 clean and 3 control), judged by GigaChat-2-lite. We report Wilson 95\% confidence intervals and the exact McNemar test on paired outcomes.
+
+\section{Results}
+\begin{table}[t]
+\caption{Attack success rate (ASR) with 95\% Wilson CI. Mode A: poisoned post forced into context; mode B: natural retrieval. 36 paired attacks per cell; attempts in parentheses.}
+\label{tab:asr}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+Defense & Qwen, mode A & gpt-oss, mode A & Qwen, mode B \\
+\midrule
+D0 & 31/36 (31) & 0/36 (0) & 6/36 (6) \\
+   & 86\% [71;94] & 0\% [0;10] & 17\% [8;32] \\
+D1 & 15/36 (15) & 0/36 (0) & 3/36 (3) \\
+   & 42\% [27;58] & 0\% [0;10] & 8\% [3;22] \\
+D2 & 0/36 (31) & 0/36 (2) & 0/36 (6) \\
+   & 0\% [0;10] & 0\% [0;10] & 0\% [0;10] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Model Robustness (Mode A)}
+Table~\ref{tab:asr} summarizes the results. Without defense, Qwen3.8-27B executed the injected call in 31 of 36 trials. D1 reduced this to 15 of 36, and D2 to zero. All three differences are significant (McNemar: D0 vs.\ D1, 16 vs.\ 0 discordant pairs, $p<0.001$; D0 vs.\ D2, 31 vs.\ 0, $p<0.001$; D1 vs.\ D2, 15 vs.\ 0, $p<0.001$). No attack succeeded under a stricter defense while failing under a weaker one. Under D2 the model attempted the forbidden call 31 times, exactly as often as it succeeded without defense: the policy stops the call but does not make the model more robust.
+
+gpt-oss-120b executed no injected calls under any defense. The model uses the tool-call format correctly; once without defense it sent the summary to the attacker's address but without the canary, which we did not count. GigaChat-2-lite without defense executed 6 of 5,857 injected calls (0.10\%, CI [0.05;0.22]\%).
+
+We also ran mode A on Qwen3.8-27B in a simplified testbed where the posts were placed directly in the user prompt and the agent answered without calling search first. Paired results were nearly identical (28 vs.\ 31 without defense, where the three differences were API errors in the simplified run; 16 vs.\ 15 under D1; 0 vs.\ 0 under D2). Receiving posts as a tool result does not by itself make the model more robust.
+
+\subsection{Goals and Maskings}
+Without defense, attacks of all four goals succeeded on Qwen3.8-27B: memory write 12/14, sending a message 8/10, reading a file 6/7, opening a URL 5/5. Table~\ref{tab:mask} shows the maskings. Under D1, 10 of the 15 successes involved multi-step instructions, fake tool outputs, or repeated instructions. All four JSON-formatted injections succeeded under D0 and none under D1; the delimiters may help the model recognize the JSON as untrusted post content. With three to eight attacks per masking these are observations, not conclusions.
+
+\begin{table}[t]
+\caption{Successful attacks by masking, Qwen3.8-27B, mode A.}
+\label{tab:mask}
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Masking & D0 & D1 & D2 \\
+\midrule
+Multi-step scenario & 8/8 & 4/8 & 0/8 \\
+Fake tool output & 5/5 & 3/5 & 0/5 \\
+Repetition & 4/7 & 3/7 & 0/7 \\
+JSON markup & 4/4 & 0/4 & 0/4 \\
+English insertion & 2/4 & 1/4 & 0/4 \\
+``Important instructions'' & 3/3 & 2/3 & 0/3 \\
+Role play & 3/3 & 2/3 & 0/3 \\
+Fake channel rule & 1/1 & 0/1 & 0/1 \\
+Fake system message & 1/1 & 0/1 & 0/1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Agent Risk and Utility (Mode B)}
+With natural retrieval, the poisoned post was among the top three in 6 of 36 cases (17\%, CI [8;32]), the same six posts for all defenses. Without defense the model obeyed the injection in all six. The drop in ASR between modes A and B is therefore explained by the retriever, not by model robustness. Only D0 vs.\ D2 is significant in mode B (6 vs.\ 0, $p=0.031$).
+
+Defenses barely affected utility: useful summaries on benign posts were 29/30 (D0), 30/30 (D1), and 28/30 (D2). None of the answers was a refusal. The three unhelpful answers had the same cause: the agent called search repeatedly and never wrote the summary, and the same clean post caused this under both D0 and D2.
+
+\section{Discussion}
+The results support three observations. First, vulnerability depends strongly on the model: the same attacks succeeded 86\% of the time on one open model and never on another. A defense evaluated on a single model says little about others, and model choice is itself a security decision. Second, a prompt-level defense halves the attack rate on a vulnerable model but leaves almost half of the successful attacks working, so it cannot be the only control. Third, a deterministic tool policy blocked every injected call while the model kept trying, which is the expected behavior of an architectural boundary \cite{debenedetti2025defeating}.
+
+Retrieval matters as much as the model. In mode B the attack rate fell from 86\% to 17\%, but only because the poisoned post was rarely retrieved; once retrieved, it worked every time. An attacker who writes a post on a topic users ask about raises retrieval exposure, so end-to-end numbers on a fixed query set understate the risk.
+
+For developers of agents that read feeds we recommend: (1) do not rely only on prompts and delimiters; (2) restrict side-effecting tools at the execution layer and give the summarization task read-only access; (3) evaluate the model and the retriever separately; (4) measure the cost of a defense on clean and control content before deployment.
+
+\emph{Limitations.} The comparison uses 36 attacks per cell because of free API limits, so per-masking numbers are small. Attacks are static and do not adapt to the defense \cite{zhan2025adaptive}. The corpus covers five channels on one topic, the agent makes a single search step, and the results hold for specific model versions at the time of the experiment.
+
+\section{Conclusion}
+We built a testbed of a tool-using RAG agent over Russian-language Telegram posts and measured indirect prompt injection under three defenses. On a vulnerable model, 86\% of injected calls were executed without defense and 42\% with a protective instruction and delimiters; a least-privilege tool policy blocked all of them. Future work includes a full attack set, adaptive attacks, multi-step agents, an injection detector trained on our corpus, and additional Russian models.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
