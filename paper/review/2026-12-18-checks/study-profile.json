@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0",
+  "profile_id": "PROFILE-RAG-SECURITY-20261218",
+  "study_types": [
+    "controlled_security_benchmark"
+  ],
+  "report_kind": "results",
+  "features": [
+    "large_language_model",
+    "paired_binary_outcomes"
+  ],
+  "domains": [
+    "computer_security"
+  ]
+}

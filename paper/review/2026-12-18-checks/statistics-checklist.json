@@ -1,0 +1,300 @@
+{
+  "schema_version": "2.0",
+  "checklist_id": "STAT-RAG-HANDOFF-20261218",
+  "study_design": "paired_security_benchmark",
+  "specialist_review": {
+    "needed": "yes",
+    "areas": [
+      "multiplicity_and_missing_api_outcomes"
+    ],
+    "requested": false
+  },
+  "items": [
+    {
+      "id": "question.estimand_alignment",
+      "category": "question",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "design.unit_and_independence",
+      "category": "design",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "design.sample_size_precision",
+      "category": "design",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "design.allocation_randomization",
+      "category": "design",
+      "applicability": "not_applicable",
+      "status": "not_applicable",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Not a randomized human trial and no continuous-valued outlier analysis is used in these paragraphs.",
+      "requested_action": ""
+    },
+    {
+      "id": "design.blinding",
+      "category": "design",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "data.inclusion_exclusion",
+      "category": "data",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "data.missing_data",
+      "category": "data",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "data.outliers_transformations",
+      "category": "data",
+      "applicability": "not_applicable",
+      "status": "not_applicable",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Not a randomized human trial and no continuous-valued outlier analysis is used in these paragraphs.",
+      "requested_action": ""
+    },
+    {
+      "id": "analysis.prespecification",
+      "category": "analysis",
+      "applicability": "applicable",
+      "status": "missing",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Protocol and referenced pilot artifacts are not present in this checkout.",
+      "requested_action": "Team lead should include the analysis plan and pilot artifacts with the assembled study."
+    },
+    {
+      "id": "analysis.method_design_alignment",
+      "category": "analysis",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "analysis.assumptions_diagnostics",
+      "category": "analysis",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "analysis.multiplicity",
+      "category": "analysis",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "analysis.clustering_repeated_measures",
+      "category": "analysis",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "results.effect_sizes_uncertainty",
+      "category": "results",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "results.denominators_flow",
+      "category": "results",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "results.complete_outcomes_harms",
+      "category": "results",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "reproducibility.data_materials_access",
+      "category": "reproducibility",
+      "applicability": "applicable",
+      "status": "missing",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Protocol and referenced pilot artifacts are not present in this checkout.",
+      "requested_action": "Team lead should include the analysis plan and pilot artifacts with the assembled study."
+    },
+    {
+      "id": "reproducibility.code_environment_parameters",
+      "category": "reproducibility",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "reproducibility.provenance_versions",
+      "category": "reproducibility",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "ethics.approval_consent_governance",
+      "category": "ethics",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    },
+    {
+      "id": "interpretation.claim_evidence_causality",
+      "category": "interpretation",
+      "applicability": "applicable",
+      "status": "verified_present",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Verified against the reported counts and bounded wording; raw-data replication is not claimed.",
+      "requested_action": ""
+    },
+    {
+      "id": "integrity.deviations_selective_reporting",
+      "category": "integrity",
+      "applicability": "applicable",
+      "status": "partly_documented",
+      "evidence_locations": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md",
+        "paper/en/README.md"
+      ],
+      "note": "Some details are reported in Section 07; the handoff does not certify the full experiment.",
+      "requested_action": "Confirm the corresponding study-level detail at team assembly; retain the stated limitation."
+    }
+  ]
+}

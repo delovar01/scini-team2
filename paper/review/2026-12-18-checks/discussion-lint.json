@@ -1,0 +1,11 @@
+{
+  "issues": [],
+  "status": "pass",
+  "summary": {
+    "errors": 0,
+    "lines_checked": 3,
+    "raw_text_echoed": false,
+    "warnings": 0
+  },
+  "tool": "lint_manuscript"
+}

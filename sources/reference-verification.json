@@ -1,0 +1,2174 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-17",
+  "scope": "61 cited works in Russian sections at commit 1f50329; 3 cited in the prepared English sections; later additions to main are outside this verification snapshot",
+  "original_bib_unchanged": true,
+  "records": [
+    {
+      "key": "yao2022react",
+      "type": "inproceedings",
+      "fields": {
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "author": "Shunyu Yao and Jeffrey Zhao and Dian Yu and Nan Du and Izhak Shafran and Karthik Narasimhan and Yuan Cao",
+        "year": "2023",
+        "url": "https://openreview.net/forum?id=WE_vluYUL-X",
+        "eprint": "2210.03629",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "The Eleventh International Conference on Learning Representations"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://openreview.net/forum?id=WE_vluYUL-X"
+      ],
+      "notes": [
+        "ICLR 2023 подтверждён camera-ready сведениями arXiv; OpenReview требует browser challenge. Онлайн-публикация, пагинация и DOI не предполагаются."
+      ],
+      "changes": {
+        "year": {
+          "original": "2022",
+          "selected": "2023"
+        },
+        "booktitle": {
+          "original": "ICLR 2023",
+          "selected": "The Eleventh International Conference on Learning Representations"
+        }
+      }
+    },
+    {
+      "key": "wang2023a",
+      "type": "article",
+      "fields": {
+        "title": "A survey on large language model based autonomous agents",
+        "author": "Lei Wang and Chen Ma and Xueyang Feng and Zeyu Zhang and Hao Yang and Jingsen Zhang and Zhiyuan Chen and Jiakai Tang and Xu Chen and Yankai Lin and Wayne Xin Zhao and Zhewei Wei and Jirong Wen",
+        "year": "2024",
+        "url": "https://doi.org/10.1007/s11704-024-40231-1",
+        "eprint": "2308.11432",
+        "archiveprefix": "arXiv",
+        "doi": "10.1007/s11704-024-40231-1",
+        "journal": "Frontiers of Computer Science",
+        "urldate": "2026-12-17",
+        "volume": "18",
+        "number": "6",
+        "eid": "186345",
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1007%2Fs11704-024-40231-1"
+      ],
+      "notes": [],
+      "changes": {
+        "title": {
+          "original": "A Survey on Large Language Model based Autonomous Agents",
+          "selected": "A survey on large language model based autonomous agents"
+        },
+        "author": {
+          "original": "Lei Wang and Chen Ma and Xueyang Feng and Zeyu Zhang and Hao Yang and Jingsen Zhang and Zhiyuan Chen and Jiakai Tang and Xu Chen and Yankai Lin and Wayne Xin Zhao and Zhewei Wei and Ji-Rong Wen",
+          "selected": "Lei Wang and Chen Ma and Xueyang Feng and Zeyu Zhang and Hao Yang and Jingsen Zhang and Zhiyuan Chen and Jiakai Tang and Xu Chen and Yankai Lin and Wayne Xin Zhao and Zhewei Wei and Jirong Wen"
+        },
+        "year": {
+          "original": "2023",
+          "selected": "2024"
+        },
+        "volume": {
+          "original": null,
+          "selected": "18"
+        },
+        "number": {
+          "original": null,
+          "selected": "6"
+        },
+        "eid": {
+          "original": null,
+          "selected": "186345"
+        }
+      }
+    },
+    {
+      "key": "lewis2020retrieval",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "author": "Patrick Lewis and Ethan Perez and Aleksandra Piktus and Fabio Petroni and Vladimir Karpukhin and Naman Goyal and Heinrich Küttler and Mike Lewis and Wen-tau Yih and Tim Rocktäschel and Sebastian Riedel and Douwe Kiela",
+        "year": "2020",
+        "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+        "eprint": "2005.11401",
+        "archiveprefix": "arXiv",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "urldate": "2026-12-17",
+        "volume": "33",
+        "pages": "9459--9474"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "NeurIPS 2020",
+          "selected": "Advances in Neural Information Processing Systems"
+        },
+        "volume": {
+          "original": null,
+          "selected": "33"
+        },
+        "pages": {
+          "original": null,
+          "selected": "9459--9474"
+        }
+      }
+    },
+    {
+      "key": "zverev2024can",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?",
+        "author": "Egor Zverev and Sahar Abdelnabi and Soroush Tabesh and Mario Fritz and Christoph Lampert",
+        "year": "2025",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html",
+        "eprint": "2403.06833",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "International Conference on Learning Representations",
+        "pages": "67147--67179"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Egor Zverev and Sahar Abdelnabi and Soroush Tabesh and Mario Fritz and Christoph H. Lampert",
+          "selected": "Egor Zverev and Sahar Abdelnabi and Soroush Tabesh and Mario Fritz and Christoph Lampert"
+        },
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "ICLR 2025",
+          "selected": "International Conference on Learning Representations"
+        },
+        "pages": {
+          "original": null,
+          "selected": "67147--67179"
+        }
+      }
+    },
+    {
+      "key": "greshake2023not",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+        "author": "Kai Greshake and Sahar Abdelnabi and Shailesh Mishra and Christoph Endres and Thorsten Holz and Mario Fritz",
+        "year": "2023",
+        "url": "https://doi.org/10.1145/3605764.3623985",
+        "eprint": "2302.12173",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1145/3605764.3623985",
+        "booktitle": "Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security",
+        "pages": "79--90",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3605764.3623985"
+      ],
+      "notes": [],
+      "changes": {
+        "title": {
+          "original": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+          "selected": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection"
+        },
+        "booktitle": {
+          "original": "ACM AISec 2023",
+          "selected": "Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security"
+        },
+        "pages": {
+          "original": null,
+          "selected": "79--90"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1145/3605764.3623985"
+        }
+      }
+    },
+    {
+      "key": "owasp2025llm",
+      "type": "misc",
+      "fields": {
+        "title": "OWASP Top 10 for LLM Applications 2025",
+        "author": "OWASP GenAI Security Project",
+        "year": "2024",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/",
+        "howpublished": "OWASP Foundation",
+        "urldate": "2026-12-17"
+      },
+      "status": "web_resource",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/"
+      ],
+      "notes": [
+        "Дата публикации официальной страницы — 17.11.2024; 2025 относится к названию редакции."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "zhan2024injecagent",
+      "type": "inproceedings",
+      "fields": {
+        "title": "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents",
+        "author": "Qiusi Zhan and Zhixiang Liang and Zifan Ying and Daniel Kang",
+        "year": "2024",
+        "url": "https://aclanthology.org/2024.findings-acl.624/",
+        "eprint": "2403.02691",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.18653/v1/2024.findings-acl.624",
+        "booktitle": "Findings of the Association for Computational Linguistics: ACL 2024",
+        "pages": "10471--10506",
+        "publisher": "Association for Computational Linguistics"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.18653%2Fv1/2024.findings-acl.624",
+        "https://aclanthology.org/2024.findings-acl.624/"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "ACL 2024 Findings",
+          "selected": "Findings of the Association for Computational Linguistics: ACL 2024"
+        },
+        "pages": {
+          "original": null,
+          "selected": "10471--10506"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2024.findings-acl.624"
+        }
+      }
+    },
+    {
+      "key": "debenedetti2024agentdojo",
+      "type": "inproceedings",
+      "fields": {
+        "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+        "author": "Edoardo Debenedetti and Jie Zhang and Mislav Balunovic and Luca Beurer-Kellner and Marc Fischer and Florian Tramèr",
+        "year": "2024",
+        "url": "https://doi.org/10.52202/079017-2636",
+        "eprint": "2406.13352",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.52202/079017-2636",
+        "booktitle": "Advances in Neural Information Processing Systems 37",
+        "pages": "82895--82920",
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.52202%2F079017-2636"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Edoardo Debenedetti and Jie Zhang and Mislav Balunović and Luca Beurer-Kellner and Marc Fischer and Florian Tramèr",
+          "selected": "Edoardo Debenedetti and Jie Zhang and Mislav Balunovic and Luca Beurer-Kellner and Marc Fischer and Florian Tramèr"
+        },
+        "booktitle": {
+          "original": "NeurIPS 2024 D\\&B",
+          "selected": "Advances in Neural Information Processing Systems 37"
+        },
+        "pages": {
+          "original": null,
+          "selected": "82895--82920"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.52202/079017-2636"
+        }
+      }
+    },
+    {
+      "key": "yi2023benchmarking",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models",
+        "author": "Jingwei Yi and Yueqi Xie and Bin Zhu and Emre Kiciman and Guangzhong Sun and Xing Xie and Fangzhao Wu",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3690624.3709179",
+        "eprint": "2312.14197",
+        "archiveprefix": "arXiv",
+        "doi": "10.1145/3690624.3709179",
+        "booktitle": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1",
+        "urldate": "2026-12-17",
+        "pages": "1809--1820",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3690624.3709179"
+      ],
+      "notes": [],
+      "changes": {
+        "title": {
+          "original": "Benchmarking and Defending Against Indirect Prompt Injection Attacks on Large Language Models",
+          "selected": "Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models"
+        },
+        "year": {
+          "original": "2023",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "KDD 2025",
+          "selected": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1809--1820"
+        }
+      }
+    },
+    {
+      "key": "zhan2025adaptive",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents",
+        "author": "Qiusi Zhan and Richard Fang and Henil Shalin Panchal and Daniel Kang",
+        "year": "2025",
+        "url": "https://aclanthology.org/2025.findings-naacl.395/",
+        "eprint": "2503.00061",
+        "archiveprefix": "arXiv",
+        "booktitle": "Findings of the Association for Computational Linguistics: NAACL 2025",
+        "urldate": "2026-12-17",
+        "doi": "10.18653/v1/2025.findings-naacl.395",
+        "pages": "7116--7132",
+        "publisher": "Association for Computational Linguistics"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.18653%2Fv1/2025.findings-naacl.395",
+        "https://aclanthology.org/2025.findings-naacl.395/"
+      ],
+      "notes": [
+        "Страницы 7116–7132 по ACL Anthology; значение 7101–7117 в Crossref отклонено как противоречащее первоисточнику."
+      ],
+      "changes": {
+        "booktitle": {
+          "original": "NAACL 2025 Findings",
+          "selected": "Findings of the Association for Computational Linguistics: NAACL 2025"
+        },
+        "pages": {
+          "original": null,
+          "selected": "7116--7132"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2025.findings-naacl.395"
+        }
+      }
+    },
+    {
+      "key": "mudarova2024",
+      "type": "article",
+      "fields": {
+        "title": "Противодействие атакам типа инъекция подсказок на большие языковые модели",
+        "author": "Мударова, Р. М. and Намиот, Д. Е.",
+        "year": "2024",
+        "url": "https://injoit.org/index.php/j1/article/download/1845/1682",
+        "journal": "International Journal of Open Information Technologies",
+        "language": "russian",
+        "urldate": "2026-12-17",
+        "volume": "12",
+        "number": "5",
+        "pages": "39--48"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://injoit.org/index.php/j1/article/download/1845/1682",
+        "https://injoit.org/index.php/j1/issue/view/139"
+      ],
+      "notes": [],
+      "changes": {
+        "volume": {
+          "original": null,
+          "selected": "12"
+        },
+        "number": {
+          "original": null,
+          "selected": "5"
+        },
+        "pages": {
+          "original": null,
+          "selected": "39--48"
+        }
+      }
+    },
+    {
+      "key": "evgrafov2026",
+      "type": "article",
+      "fields": {
+        "title": "Методы атак и защиты в агентных системах на основе больших языковых моделей",
+        "author": "Евграфов, В. А. and Нутфуллин, Б. М. and Намиот, Д. Е.",
+        "year": "2026",
+        "url": "https://www.injoit.org/index.php/j1/article/view/2539",
+        "journal": "International Journal of Open Information Technologies",
+        "language": "russian",
+        "urldate": "2026-12-17",
+        "volume": "14",
+        "number": "5",
+        "pages": "1--8"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.injoit.org/index.php/j1/article/view/2539",
+        "https://www.injoit.org/index.php/j1/issue/view/163"
+      ],
+      "notes": [],
+      "changes": {
+        "volume": {
+          "original": null,
+          "selected": "14"
+        },
+        "number": {
+          "original": null,
+          "selected": "5"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1--8"
+        }
+      }
+    },
+    {
+      "key": "perez2022ignore",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Ignore Previous Prompt: Attack Techniques For Language Models",
+        "author": "Fábio Perez and Ian Ribeiro",
+        "year": "2022",
+        "url": "https://arxiv.org/abs/2211.09527",
+        "eprint": "2211.09527",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "NeurIPS 2022 Workshop on Machine Learning Safety"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2211.09527"
+      ],
+      "notes": [
+        "Workshop указан в author-supplied comments arXiv. Отдельные DOI и сквозные страницы не подтверждены и не добавлены."
+      ],
+      "changes": {
+        "booktitle": {
+          "original": "NeurIPS 2022 ML Safety Workshop",
+          "selected": "NeurIPS 2022 Workshop on Machine Learning Safety"
+        }
+      }
+    },
+    {
+      "key": "liu2023prompt",
+      "type": "misc",
+      "fields": {
+        "title": "Prompt Injection attack against LLM-integrated Applications",
+        "author": "Yi Liu and Gelei Deng and Yuekang Li and Kailong Wang and Zihao Wang and Xiaofeng Wang and Tianwei Zhang and Yepang Liu and Haoyu Wang and Yan Zheng and Leo Yu Zhang and Yang Liu",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2306.05499",
+        "eprint": "2306.05499",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2306.05499"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "liu2023formalizing",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+        "author": "Yupei Liu and Yuqi Jia and Runpeng Geng and Jinyuan Jia and Neil Zhenqiang Gong",
+        "year": "2024",
+        "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei",
+        "eprint": "2310.12815",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "33rd USENIX Security Symposium (USENIX Security 24)",
+        "pages": "1831--1847"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2023",
+          "selected": "2024"
+        },
+        "booktitle": {
+          "original": "USENIX Security 2024",
+          "selected": "33rd USENIX Security Symposium (USENIX Security 24)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1831--1847"
+        }
+      }
+    },
+    {
+      "key": "yi2024jailbreak",
+      "type": "misc",
+      "fields": {
+        "title": "Jailbreak Attacks and Defenses Against Large Language Models: A Survey",
+        "author": "Sibo Yi and Yule Liu and Zhen Sun and Tianshuo Cong and Xinlei He and Jiaxing Song and Ke Xu and Qi Li",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2407.04295",
+        "eprint": "2407.04295",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2407.04295"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "shen2023do",
+      "type": "inproceedings",
+      "fields": {
+        "title": "\"Do Anything Now\": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models",
+        "author": "Xinyue Shen and Zeyuan Chen and Michael Backes and Yun Shen and Yang Zhang",
+        "year": "2024",
+        "url": "https://doi.org/10.1145/3658644.3670388",
+        "eprint": "2308.03825",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1145/3658644.3670388",
+        "booktitle": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+        "pages": "1671--1685",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3658644.3670388"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2023",
+          "selected": "2024"
+        },
+        "booktitle": {
+          "original": "ACM CCS 2024",
+          "selected": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1671--1685"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1145/3658644.3670388"
+        }
+      }
+    },
+    {
+      "key": "zou2023universal",
+      "type": "misc",
+      "fields": {
+        "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+        "author": "Andy Zou and Zifan Wang and Nicholas Carlini and Milad Nasr and J. Zico Kolter and Matt Fredrikson",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2307.15043",
+        "eprint": "2307.15043",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2307.15043"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "wei2023jailbroken",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Jailbroken: How Does LLM Safety Training Fail?",
+        "author": "Alexander Wei and Nika Haghtalab and Jacob Steinhardt",
+        "year": "2023",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html",
+        "eprint": "2307.02483",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.52202/075280-3508",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "pages": "80079--80110",
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+        "volume": "36"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.52202%2F075280-3508",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "NeurIPS 2023",
+          "selected": "Advances in Neural Information Processing Systems"
+        },
+        "volume": {
+          "original": null,
+          "selected": "36"
+        },
+        "pages": {
+          "original": null,
+          "selected": "80079--80110"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.52202/075280-3508"
+        }
+      }
+    },
+    {
+      "key": "chao2023jailbreaking",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Jailbreaking Black Box Large Language Models in Twenty Queries",
+        "author": "Patrick Chao and Alexander Robey and Edgar Dobriban and Hamed Hassani and George J. Pappas and Eric Wong",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/satml64287.2025.00010",
+        "eprint": "2310.08419",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1109/satml64287.2025.00010",
+        "booktitle": "2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+        "pages": "23--42",
+        "publisher": "IEEE"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1109%2Fsatml64287.2025.00010"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2023",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "23--42"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1109/satml64287.2025.00010"
+        }
+      }
+    },
+    {
+      "key": "schulhoff2023ignore",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition",
+        "author": "Sander Schulhoff and Jeremy Pinto and Anaum Khan and Louis-François Bouchard and Chenglei Si and Svetlina Anati and Valen Tagliabue and Anson Kost and Christopher Carnahan and Jordan Lee Boyd-Graber",
+        "year": "2023",
+        "url": "https://aclanthology.org/2023.emnlp-main.302/",
+        "eprint": "2311.16119",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+        "doi": "10.18653/v1/2023.emnlp-main.302",
+        "pages": "4945--4977"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://aclanthology.org/2023.emnlp-main.302/"
+      ],
+      "notes": [
+        "Название опубликованной версии и имя Anson Kost взяты из ACL Anthology, а не перенесены из препринта."
+      ],
+      "changes": {
+        "title": {
+          "original": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition",
+          "selected": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition"
+        },
+        "author": {
+          "original": "Sander Schulhoff and Jeremy Pinto and Anaum Khan and Louis-François Bouchard and Chenglei Si and Svetlina Anati and Valen Tagliabue and Anson Liu Kost and Christopher Carnahan and Jordan Boyd-Graber",
+          "selected": "Sander Schulhoff and Jeremy Pinto and Anaum Khan and Louis-François Bouchard and Chenglei Si and Svetlina Anati and Valen Tagliabue and Anson Kost and Christopher Carnahan and Jordan Lee Boyd-Graber"
+        },
+        "booktitle": {
+          "original": "EMNLP 2023",
+          "selected": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing"
+        },
+        "pages": {
+          "original": null,
+          "selected": "4945--4977"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2023.emnlp-main.302"
+        }
+      }
+    },
+    {
+      "key": "chen2024agentpoison",
+      "type": "inproceedings",
+      "fields": {
+        "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+        "author": "Zhaorun Chen and Zhen Xiang and Chaowei Xiao and Dawn Song and Bo Li",
+        "year": "2024",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html",
+        "eprint": "2407.12784",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.52202/079017-4136",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "pages": "130185--130213",
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+        "volume": "37"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.52202%2F079017-4136",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "NeurIPS 2024",
+          "selected": "Advances in Neural Information Processing Systems"
+        },
+        "volume": {
+          "original": null,
+          "selected": "37"
+        },
+        "pages": {
+          "original": null,
+          "selected": "130185--130213"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.52202/079017-4136"
+        }
+      }
+    },
+    {
+      "key": "maloyan2026sleeper",
+      "type": "article",
+      "fields": {
+        "title": "Sleeper Channels and Provenance Gates: Persistent Prompt Injection in Always-on Autonomous AI Agents",
+        "author": "Narek Maloyan and Dmitry Namiot",
+        "year": "2026",
+        "url": "https://injoit.org/index.php/j1/article/view/2621",
+        "journal": "International Journal of Open Information Technologies",
+        "language": "english",
+        "urldate": "2026-12-17",
+        "volume": "14",
+        "number": "6",
+        "pages": "1--8"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://injoit.org/index.php/j1/article/view/2621",
+        "https://www.injoit.org/index.php/j1/issue/view/164"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Maloyan, N. and Namiot, D.",
+          "selected": "Narek Maloyan and Dmitry Namiot"
+        },
+        "volume": {
+          "original": null,
+          "selected": "14"
+        },
+        "number": {
+          "original": null,
+          "selected": "6"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1--8"
+        }
+      }
+    },
+    {
+      "key": "zhong2023poisoning",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Poisoning Retrieval Corpora by Injecting Adversarial Passages",
+        "author": "Zexuan Zhong and Ziqing Huang and Alexander Wettig and Danqi Chen",
+        "year": "2023",
+        "url": "https://aclanthology.org/2023.emnlp-main.849/",
+        "eprint": "2310.19156",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.18653/v1/2023.emnlp-main.849",
+        "booktitle": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+        "pages": "13764--13775",
+        "publisher": "Association for Computational Linguistics"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.18653%2Fv1/2023.emnlp-main.849",
+        "https://aclanthology.org/2023.emnlp-main.849/"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "EMNLP 2023",
+          "selected": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing"
+        },
+        "pages": {
+          "original": null,
+          "selected": "13764--13775"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2023.emnlp-main.849"
+        }
+      }
+    },
+    {
+      "key": "zou2024poisonedrag",
+      "type": "inproceedings",
+      "fields": {
+        "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+        "author": "Wei Zou and Runpeng Geng and Binghui Wang and Jinyuan Jia",
+        "year": "2025",
+        "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag",
+        "eprint": "2402.07867",
+        "archiveprefix": "arXiv",
+        "booktitle": "34th USENIX Security Symposium (USENIX Security 25)",
+        "urldate": "2026-12-17",
+        "pages": "3827--3844",
+        "publisher": "USENIX Association"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "USENIX Security 2025",
+          "selected": "34th USENIX Security Symposium (USENIX Security 25)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "3827--3844"
+        }
+      }
+    },
+    {
+      "key": "xue2024badrag",
+      "type": "misc",
+      "fields": {
+        "title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+        "author": "Jiaqi Xue and Mengxin Zheng and Yebowen Hu and Fei Liu and Xun Chen and Qian Lou",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2406.00083",
+        "eprint": "2406.00083",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.00083"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "zhang2026practical",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Practical Poisoning Attacks against Retrieval-Augmented Generation",
+        "author": "Baolei Zhang and Yuxi Chen and Zhuqing Liu and Lihai Nie and Tong Li and Zheli Liu and Minghong Fang",
+        "year": "2026",
+        "booktitle": "Proceedings of the 31st ACM Symposium on Access Control Models and Technologies",
+        "pages": "33--44",
+        "doi": "10.1145/3750555.3811900",
+        "url": "https://doi.org/10.1145/3750555.3811900",
+        "eprint": "2504.03957",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3750555.3811900"
+      ],
+      "notes": [],
+      "changes": {}
+    },
+    {
+      "key": "zhang2024hijackrag",
+      "type": "misc",
+      "fields": {
+        "title": "HijackRAG: Hijacking Attacks against Retrieval-Augmented Large Language Models",
+        "author": "Yucheng Zhang and Qinfeng Li and Tianyu Du and Xuhong Zhang and Xinkui Zhao and Zhengwen Feng and Jianwei Yin",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2410.22832",
+        "eprint": "2410.22832",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2410.22832"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "shafran2025machine",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents",
+        "author": "Avital Shafran and Roei Schuster and Vitaly Shmatikov",
+        "year": "2025",
+        "booktitle": "34th USENIX Security Symposium (USENIX Security 25)",
+        "pages": "3787--3806",
+        "publisher": "USENIX Association",
+        "isbn": "978-1-939133-52-6",
+        "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/shafran",
+        "eprint": "2406.05870",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/shafran"
+      ],
+      "notes": [],
+      "changes": {}
+    },
+    {
+      "key": "zhang2024human",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Human-Imperceptible Retrieval Poisoning Attacks in LLM-Powered Applications",
+        "author": "Quan Zhang and Binqi Zeng and Chijin Zhou and Gwihwan Go and Heyuan Shi and Yu Jiang",
+        "year": "2024",
+        "booktitle": "Companion Proceedings of the 32nd ACM International Conference on the Foundations of Software Engineering",
+        "pages": "502--506",
+        "doi": "10.1145/3663529.3663786",
+        "url": "https://doi.org/10.1145/3663529.3663786",
+        "eprint": "2404.17196",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3663529.3663786"
+      ],
+      "notes": [],
+      "changes": {}
+    },
+    {
+      "key": "castagnaro2025hidden",
+      "type": "inproceedings",
+      "fields": {
+        "title": "The Hidden Threat in Plain Text: Attacking RAG Data Loaders",
+        "author": "Alberto Castagnaro and Umberto Salviati and Mauro Conti and Luca Pajola and Simeone Pizzi",
+        "year": "2025",
+        "booktitle": "Proceedings of the 18th ACM Workshop on Artificial Intelligence and Security",
+        "pages": "170--181",
+        "doi": "10.1145/3733799.3762976",
+        "url": "https://doi.org/10.1145/3733799.3762976",
+        "eprint": "2507.05093",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3733799.3762976"
+      ],
+      "notes": [],
+      "changes": {}
+    },
+    {
+      "key": "fu2024imprompter",
+      "type": "misc",
+      "fields": {
+        "title": "Imprompter: Tricking LLM Agents into Improper Tool Use",
+        "author": "Xiaohan Fu and Shuheng Li and Zihan Wang and Yihao Liu and Rajesh K. Gupta and Taylor Berg-Kirkpatrick and Earlence Fernandes",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2410.14923",
+        "eprint": "2410.14923",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2410.14923"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "cohen2024here",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems",
+        "author": "Stav Cohen and Ron Bitton and Ben Nassi",
+        "year": "2025",
+        "url": "https://cris.tau.ac.il/en/publications/here-comes-the-ai-worm-preventing-the-propagation-of-adversarial-/",
+        "eprint": "2403.02817",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+        "pages": "3975--3989",
+        "doi": "10.1145/3719027.3765196"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://cris.tau.ac.il/en/publications/here-comes-the-ai-worm-preventing-the-propagation-of-adversarial-/"
+      ],
+      "notes": [],
+      "changes": {
+        "title": {
+          "original": "Here Comes The AI Worm: Unleashing Zero-click Worms that Target GenAI-Powered Applications",
+          "selected": "Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems"
+        },
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security"
+        },
+        "pages": {
+          "original": null,
+          "selected": "3975--3989"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1145/3719027.3765196"
+        }
+      }
+    },
+    {
+      "key": "hines2024defending",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+        "author": "Keegan Hines and Gary Lopez and Matthew Hall and Federico Zarfati and Yonatan Zunger and Emre Kıcıman",
+        "year": "2024",
+        "url": "https://ceur-ws.org/Vol-3920/paper03.pdf",
+        "eprint": "2403.14720",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Proceedings of the Conference on Applied Machine Learning in Information Security (CAMLIS 2024)",
+        "series": "CEUR Workshop Proceedings",
+        "volume": "3920",
+        "pages": "48--62"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://ceur-ws.org/Vol-3920/paper03.pdf",
+        "https://ceur-ws.org/Vol-3920/"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Keegan Hines and Gary Lopez and Matthew Hall and Federico Zarfati and Yonatan Zunger and Emre Kiciman",
+          "selected": "Keegan Hines and Gary Lopez and Matthew Hall and Federico Zarfati and Yonatan Zunger and Emre Kıcıman"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "Proceedings of the Conference on Applied Machine Learning in Information Security (CAMLIS 2024)"
+        },
+        "volume": {
+          "original": null,
+          "selected": "3920"
+        },
+        "pages": {
+          "original": null,
+          "selected": "48--62"
+        }
+      }
+    },
+    {
+      "key": "chen2024struq",
+      "type": "inproceedings",
+      "fields": {
+        "title": "StruQ: Defending Against Prompt Injection with Structured Queries",
+        "author": "Sizhe Chen and Julien Piet and Chawin Sitawarin and David Wagner",
+        "year": "2025",
+        "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe",
+        "eprint": "2402.06363",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "34th USENIX Security Symposium (USENIX Security 25)",
+        "pages": "2383--2400"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "USENIX Security 2025",
+          "selected": "34th USENIX Security Symposium (USENIX Security 25)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "2383--2400"
+        }
+      }
+    },
+    {
+      "key": "wallace2024the",
+      "type": "misc",
+      "fields": {
+        "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+        "author": "Eric Wallace and Kai Xiao and Reimar Leike and Lilian Weng and Johannes Heidecke and Alex Beutel",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2404.13208",
+        "eprint": "2404.13208",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2404.13208"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "wu2024isolategpt",
+      "type": "inproceedings",
+      "fields": {
+        "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
+        "author": "Yuhao Wu and Franziska Roesner and Tadayoshi Kohno and Ning Zhang and Umar Iqbal",
+        "year": "2025",
+        "url": "https://www.ndss-symposium.org/ndss-paper/isolategpt-an-execution-isolation-architecture-for-llm-based-agentic-systems/",
+        "eprint": "2403.04960",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Network and Distributed System Security Symposium (NDSS 2025)",
+        "doi": "10.14722/ndss.2025.241131"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.ndss-symposium.org/ndss-paper/isolategpt-an-execution-isolation-architecture-for-llm-based-agentic-systems/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2025-1131-paper.pdf"
+      ],
+      "notes": [
+        "DOI проверен в выходных данных опубликованного PDF NDSS 2025; страницы в глобальной пагинации сборника не предполагаются."
+      ],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "NDSS 2025",
+          "selected": "Network and Distributed System Security Symposium (NDSS 2025)"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.14722/ndss.2025.241131"
+        }
+      }
+    },
+    {
+      "key": "nasr2025the",
+      "type": "inproceedings",
+      "fields": {
+        "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
+        "author": "Milad Nasr and Nicholas Carlini and Chawin Sitawarin and Sander V. Schulhoff and Jamie Hayes and Michael Ilie and Juliette Pluto and Shuang Song and Harsh Chaudhari and Ilia Shumailov and Abhradeep Guha Thakurta and Kai Yuanqing Xiao and Andreas Terzis and Florian Tramèr",
+        "year": "2026",
+        "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/nasr",
+        "eprint": "2510.09023",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "35th USENIX Security Symposium (USENIX Security 26)",
+        "pages": "1467--1486"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/nasr"
+      ],
+      "notes": [],
+      "changes": {
+        "title": {
+          "original": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections",
+          "selected": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections"
+        },
+        "author": {
+          "original": "Milad Nasr and Nicholas Carlini and Chawin Sitawarin and Sander V. Schulhoff and Jamie Hayes and Michael Ilie and Juliette Pluto and Shuang Song and Harsh Chaudhari and Ilia Shumailov and Abhradeep Thakurta and Kai Yuanqing Xiao and Andreas Terzis and Florian Tramèr",
+          "selected": "Milad Nasr and Nicholas Carlini and Chawin Sitawarin and Sander V. Schulhoff and Jamie Hayes and Michael Ilie and Juliette Pluto and Shuang Song and Harsh Chaudhari and Ilia Shumailov and Abhradeep Guha Thakurta and Kai Yuanqing Xiao and Andreas Terzis and Florian Tramèr"
+        },
+        "year": {
+          "original": "2025",
+          "selected": "2026"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "35th USENIX Security Symposium (USENIX Security 26)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1467--1486"
+        }
+      }
+    },
+    {
+      "key": "vassilev2025nist",
+      "type": "techreport",
+      "fields": {
+        "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2 E2025)",
+        "author": "Apostol Vassilev and Alina Oprea and Alie Fordyce and Hyrum Anderson and Xander Davies and Maia Hamin",
+        "year": "2025",
+        "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+        "institution": "National Institute of Standards and Technology",
+        "number": "NIST AI 100-2 E2025",
+        "doi": "10.6028/NIST.AI.100-2e2025",
+        "urldate": "2026-12-17"
+      },
+      "status": "technical_report",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+      ],
+      "notes": [
+        "Сохранены шесть авторов по NIST; неполный список из одного автора в Crossref не использован."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "deng2024ai",
+      "type": "article",
+      "fields": {
+        "title": "AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways",
+        "author": "Zehang Deng and Yongjian Guo and Changzhou Han and Wanlun Ma and Junwu Xiong and Sheng Wen and Yang Xiang",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3716628",
+        "eprint": "2406.02630",
+        "archiveprefix": "arXiv",
+        "doi": "10.1145/3716628",
+        "journal": "ACM Computing Surveys",
+        "urldate": "2026-12-17",
+        "volume": "57",
+        "number": "7",
+        "pages": "1--36",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "eid": "182"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3716628"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "volume": {
+          "original": null,
+          "selected": "57"
+        },
+        "number": {
+          "original": null,
+          "selected": "7"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1--36"
+        },
+        "eid": {
+          "original": null,
+          "selected": "182"
+        }
+      }
+    },
+    {
+      "key": "morgia2023tgdataset",
+      "type": "inproceedings",
+      "fields": {
+        "title": "TGDataset: Collecting and Exploring the Largest Telegram Channels Dataset",
+        "author": "Massimo La Morgia and Alessandro Mei and Alberto Maria Mongardini",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3690624.3709397",
+        "eprint": "2303.05345",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1145/3690624.3709397",
+        "booktitle": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1",
+        "pages": "2325--2334",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3690624.3709397"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2023",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1"
+        },
+        "pages": {
+          "original": null,
+          "selected": "2325--2334"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1145/3690624.3709397"
+        }
+      }
+    },
+    {
+      "key": "baumgartner2020the",
+      "type": "article",
+      "fields": {
+        "title": "The Pushshift Telegram Dataset",
+        "author": "Jason Baumgartner and Savvas Zannettou and Megan Squire and Jeremy Blackburn",
+        "year": "2020",
+        "url": "https://doi.org/10.1609/icwsm.v14i1.7348",
+        "eprint": "2001.08438",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1609/icwsm.v14i1.7348",
+        "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+        "volume": "14",
+        "pages": "840--847",
+        "publisher": "Association for the Advancement of Artificial Intelligence (AAAI)"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1609%2Ficwsm.v14i1.7348"
+      ],
+      "notes": [],
+      "changes": {
+        "booktitle": {
+          "original": "ICWSM 2020",
+          "selected": null
+        },
+        "journal": {
+          "original": null,
+          "selected": "Proceedings of the International AAAI Conference on Web and Social Media"
+        },
+        "volume": {
+          "original": null,
+          "selected": "14"
+        },
+        "pages": {
+          "original": null,
+          "selected": "840--847"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1609/icwsm.v14i1.7348"
+        }
+      }
+    },
+    {
+      "key": "namiot2025agents",
+      "type": "article",
+      "fields": {
+        "title": "О кибербезопасности ИИ-агентов",
+        "author": "Намиот, Д. Е. and Ильюшин, Е. А.",
+        "year": "2025",
+        "url": "https://injoit.org/index.php/j1/article/view/2256",
+        "journal": "International Journal of Open Information Technologies",
+        "language": "russian",
+        "urldate": "2026-12-17",
+        "volume": "13",
+        "number": "9",
+        "pages": "13--24"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://injoit.org/index.php/j1/article/view/2256",
+        "https://injoit.ru/index.php/j1/article/download/2256/1964"
+      ],
+      "notes": [],
+      "changes": {
+        "volume": {
+          "original": null,
+          "selected": "13"
+        },
+        "number": {
+          "original": null,
+          "selected": "9"
+        },
+        "pages": {
+          "original": null,
+          "selected": "13--24"
+        }
+      }
+    },
+    {
+      "key": "cui2024risk",
+      "type": "misc",
+      "fields": {
+        "title": "Risk Taxonomy, Mitigation, and Assessment Benchmarks of Large Language Model Systems",
+        "author": "Tianyu Cui and Yanling Wang and Chuanpu Fu and Yong Xiao and Sijia Li and Xinhao Deng and Yunpeng Liu and Qinglin Zhang and Ziyi Qiu and Peiyang Li and Zhixing Tan and Junwu Xiong and Xinyu Kong and Zujie Wen and Ke Xu and Qi Li",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2401.05778",
+        "eprint": "2401.05778",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2401.05778"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "ruan2023identifying",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+        "author": "Yangjun Ruan and Honghua Dong and Andrew Wang and Silviu Pitis and Yongchao Zhou and Jimmy Ba and Yann Dubois and Chris Maddison and Tatsunori Hashimoto",
+        "year": "2024",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html",
+        "eprint": "2309.15817",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "International Conference on Learning Representations",
+        "pages": "27031--27098"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Yangjun Ruan and Honghua Dong and Andrew Wang and Silviu Pitis and Yongchao Zhou and Jimmy Ba and Yann Dubois and Chris J. Maddison and Tatsunori Hashimoto",
+          "selected": "Yangjun Ruan and Honghua Dong and Andrew Wang and Silviu Pitis and Yongchao Zhou and Jimmy Ba and Yann Dubois and Chris Maddison and Tatsunori Hashimoto"
+        },
+        "year": {
+          "original": "2023",
+          "selected": "2024"
+        },
+        "booktitle": {
+          "original": "ICLR 2024",
+          "selected": "International Conference on Learning Representations"
+        },
+        "pages": {
+          "original": null,
+          "selected": "27031--27098"
+        }
+      }
+    },
+    {
+      "key": "tete2024threat",
+      "type": "misc",
+      "fields": {
+        "title": "Threat Modelling and Risk Analysis for Large Language Model (LLM)-Powered Applications",
+        "author": "Stephen Burabari Tete",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2406.11007",
+        "eprint": "2406.11007",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.11007"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "mitre2026atlas",
+      "type": "misc",
+      "fields": {
+        "title": "MITRE ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems",
+        "author": "{MITRE}",
+        "year": "2026",
+        "url": "https://atlas.mitre.org/",
+        "howpublished": "The MITRE Corporation",
+        "note": "Версия данных 2026.09 от 15.09.2026, https://github.com/mitre-atlas/atlas-data",
+        "urldate": "2026-12-17"
+      },
+      "status": "web_resource",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.09"
+      ],
+      "notes": [
+        "Версия v2026.09 и дата 15.09.2026 подтверждены официальным релизом atlas-data; используется версия, указанная в проекте, а не утверждение о последней версии."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "owasp2025agentic",
+      "type": "misc",
+      "fields": {
+        "title": "OWASP Top 10 for Agentic Applications for 2026",
+        "author": "{OWASP GenAI Security Project}",
+        "year": "2025",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "howpublished": "OWASP Foundation",
+        "note": "Опубликовано 09.12.2025",
+        "urldate": "2026-12-17"
+      },
+      "status": "web_resource",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+      ],
+      "notes": [
+        "Дата публикации официальной страницы — 09.12.2025; 2026 относится к названию редакции."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "shi2025progent",
+      "type": "misc",
+      "fields": {
+        "title": "Progent: Securing AI Agents with Privilege Control",
+        "author": "Tianneng Shi and Jingxuan He and Zhun Wang and Hongwei Li and Linyu Wu and Wenbo Guo and Dawn Song",
+        "year": "2025",
+        "url": "https://arxiv.org/abs/2504.11703",
+        "eprint": "2504.11703",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2504.11703",
+        "https://jxhe.info/"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия.",
+        "Авторская страница также относит работу к arXiv preprints (2025)."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "chen2025robustness",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Robustness via Referencing: Defending against Prompt Injection Attacks by Referencing the Executed Instruction",
+        "author": "Yulin Chen and Haoran Li and Yuan Sui and Yue Liu and Yufei He and Xiaoling Bai and Chi Fei and Yabo Li and Haozhe Ma and Yangqiu Song and Bryan Hooi",
+        "year": "2026",
+        "url": "https://aclanthology.org/2026.findings-acl.61/",
+        "eprint": "2504.20472",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.18653/v1/2026.findings-acl.61",
+        "booktitle": "Findings of the Association for Computational Linguistics: ACL 2026",
+        "pages": "1194--1215",
+        "publisher": "Association for Computational Linguistics"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.18653%2Fv1/2026.findings-acl.61",
+        "https://aclanthology.org/2026.findings-acl.61/",
+        "https://aclanthology.org/2026.findings-acl.61.pdf"
+      ],
+      "notes": [
+        "Имя Yabo Li сохранено по первой странице опубликованного PDF; порядок Li Yabo в HTML/BibTeX метаданных не перенесён."
+      ],
+      "changes": {
+        "year": {
+          "original": "2025",
+          "selected": "2026"
+        },
+        "booktitle": {
+          "original": "ACL 2026 Findings",
+          "selected": "Findings of the Association for Computational Linguistics: ACL 2026"
+        },
+        "pages": {
+          "original": null,
+          "selected": "1194--1215"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2026.findings-acl.61"
+        }
+      }
+    },
+    {
+      "key": "chen2024secalign",
+      "type": "inproceedings",
+      "fields": {
+        "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+        "author": "Sizhe Chen and Arman Zharmagambetov and Saeed Mahloujifar and Kamalika Chaudhuri and David Wagner and Chuan Guo",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3719027.3744836",
+        "eprint": "2410.05451",
+        "archiveprefix": "arXiv",
+        "doi": "10.1145/3719027.3744836",
+        "booktitle": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+        "urldate": "2026-12-17",
+        "pages": "2833--2847",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3719027.3744836"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "ACM CCS 2025",
+          "selected": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security"
+        },
+        "pages": {
+          "original": null,
+          "selected": "2833--2847"
+        }
+      }
+    },
+    {
+      "key": "inan2023llama",
+      "type": "misc",
+      "fields": {
+        "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+        "author": "Hakan Inan and Kartikeya Upasani and Jianfeng Chi and Rashi Rungta and Krithika Iyer and Yuning Mao and Michael Tontchev and Qing Hu and Brian Fuller and Davide Testuggine and Madian Khabsa",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2312.06674",
+        "eprint": "2312.06674",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2312.06674"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "jacob2025promptshield",
+      "type": "inproceedings",
+      "fields": {
+        "title": "PromptShield: Deployable Detection for Prompt Injection Attacks",
+        "author": "Dennis Jacob and Hend Alzahrani and Zhanhao Hu and Basel Alomair and David Wagner",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3714393.3726501",
+        "eprint": "2501.15145",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1145/3714393.3726501",
+        "booktitle": "Proceedings of the Fifteenth ACM Conference on Data and Application Security and Privacy",
+        "pages": "341--352",
+        "publisher": "ACM"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1145%2F3714393.3726501",
+        "https://whothu.github.io/publications/"
+      ],
+      "notes": [
+        "Crossref: ошибочная published-print=2024; использован 2025 по published-online, названию CODASPY 25 и библиографии автора."
+      ],
+      "changes": {
+        "booktitle": {
+          "original": "ACM CODASPY 2025",
+          "selected": "Proceedings of the Fifteenth ACM Conference on Data and Application Security and Privacy"
+        },
+        "pages": {
+          "original": null,
+          "selected": "341--352"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1145/3714393.3726501"
+        }
+      }
+    },
+    {
+      "key": "li2024injecguard",
+      "type": "inproceedings",
+      "fields": {
+        "title": "PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free",
+        "author": "Hao Li and Xiaogeng Liu and Ning Zhang and Chaowei Xiao",
+        "year": "2025",
+        "url": "https://aclanthology.org/2025.acl-long.1468/",
+        "eprint": "2410.22770",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+        "doi": "10.18653/v1/2025.acl-long.1468",
+        "pages": "30420--30437"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://aclanthology.org/2025.acl-long.1468/"
+      ],
+      "notes": [
+        "Опубликованная версия PIGuard (2025): изменены название и список авторов — добавлены Ning Zhang и Chaowei Xiao; исходный ключ сохранён."
+      ],
+      "changes": {
+        "title": {
+          "original": "InjecGuard: Benchmarking and Mitigating Over-defense in Prompt Injection Guardrail Models",
+          "selected": "PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free"
+        },
+        "author": {
+          "original": "Hao Li and Xiaogeng Liu",
+          "selected": "Hao Li and Xiaogeng Liu and Ning Zhang and Chaowei Xiao"
+        },
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "30420--30437"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.18653/v1/2025.acl-long.1468"
+        }
+      }
+    },
+    {
+      "key": "krokhin2025",
+      "type": "article",
+      "fields": {
+        "title": "Анализ влияния обфускации входных данных на эффективность языковых моделей в обнаружении инъекции подсказок",
+        "author": "Крохин, А. С. and Гусев, М. М.",
+        "year": "2025",
+        "url": "https://e-notabene.ru/view_article.php?aurora=0&id_article=73939&logged=0&nb=1",
+        "journal": "Программные системы и вычислительные методы",
+        "language": "russian",
+        "urldate": "2026-12-17",
+        "number": "2",
+        "pages": "44--62",
+        "doi": "10.7256/2454-0714.2025.2.73939"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://e-notabene.ru/view_article.php?aurora=0&id_article=73939&logged=0&nb=1"
+      ],
+      "notes": [],
+      "changes": {
+        "number": {
+          "original": null,
+          "selected": "2"
+        },
+        "pages": {
+          "original": null,
+          "selected": "44--62"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.7256/2454-0714.2025.2.73939"
+        }
+      }
+    },
+    {
+      "key": "debenedetti2025defeating",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Defeating Prompt Injections by Design",
+        "author": "Edoardo Debenedetti and Ilia Shumailov and Tianqi Fan and Jamie Hayes and Nicholas Carlini and Daniel Fabian and Christoph Kern and Chongyang Shi and Andreas Terzis and Florian Tramèr",
+        "year": "2026",
+        "url": "https://doi.org/10.1109/satml68715.2026.00040",
+        "eprint": "2503.18813",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1109/satml68715.2026.00040",
+        "booktitle": "2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+        "pages": "587--618",
+        "publisher": "IEEE"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1109%2Fsatml68715.2026.00040"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2025",
+          "selected": "2026"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "587--618"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1109/satml68715.2026.00040"
+        }
+      }
+    },
+    {
+      "key": "beurerkellner2025design",
+      "type": "misc",
+      "fields": {
+        "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+        "author": "Luca Beurer-Kellner and Beat Buesser and Ana-Maria Creţu and Edoardo Debenedetti and Daniel Dobos and Daniel Fabian and Marc Fischer and David Froelicher and Kathrin Grosse and Daniel Naeff and Ezinwanne Ozoani and Andrew Paverd and Florian Tramèr and Václav Volhejn",
+        "year": "2025",
+        "url": "https://arxiv.org/abs/2506.08837",
+        "eprint": "2506.08837",
+        "archiveprefix": "arXiv",
+        "note": "arXiv preprint",
+        "urldate": "2026-12-17"
+      },
+      "status": "verified_preprint",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.08837"
+      ],
+      "notes": [
+        "Проверен препринт; поиск опубликованной версии по названию/идентификатору не подтвердил отдельную публикацию. Это не доказательство её отсутствия."
+      ],
+      "changes": {}
+    },
+    {
+      "key": "costa2025securing",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Securing AI Agents with Information-Flow Control",
+        "author": "Manuel Costa and Boris Köpf and Aashish Kolluri and Andrew Paverd and Mark Russinovich and Ahmed Salem and Shruti Tople and Lukas Wutschitz and Santiago Zanella-Béguelin",
+        "year": "2026",
+        "url": "https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/",
+        "eprint": "2505.23643",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "Neural Information Processing Systems (NeurIPS 2026)"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/",
+        "https://boriskoepf.de/research.html"
+      ],
+      "notes": [
+        "NeurIPS 2026 подтверждён Microsoft Research и страницей автора. Пагинация и издательский DOI не заявлены источником; не достроены."
+      ],
+      "changes": {
+        "year": {
+          "original": "2025",
+          "selected": "2026"
+        },
+        "booktitle": {
+          "original": null,
+          "selected": "Neural Information Processing Systems (NeurIPS 2026)"
+        }
+      }
+    },
+    {
+      "key": "pearce2022asleep",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions",
+        "author": "Hammond Pearce and Baleegh Ahmad and Benjamin Tan and Brendan Dolan-Gavitt and Ramesh Karri",
+        "year": "2022",
+        "url": "https://doi.org/10.1109/sp46214.2022.9833571",
+        "eprint": "2108.09293",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.1109/sp46214.2022.9833571",
+        "booktitle": "2022 IEEE Symposium on Security and Privacy (SP)",
+        "pages": "754--768",
+        "publisher": "IEEE"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1109%2FSP46214.2022.9833571",
+        "https://api.crossref.org/works/10.1109%2Fsp46214.2022.9833571"
+      ],
+      "notes": [
+        "Описана исходная IEEE S&P 2022 версия. Одноимённая журнальная версия CACM (2025, DOI 10.1145/3610721) не смешана с конференционной."
+      ],
+      "changes": {
+        "title": {
+          "original": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions",
+          "selected": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions"
+        },
+        "booktitle": {
+          "original": "IEEE S\\&P 2022",
+          "selected": "2022 IEEE Symposium on Security and Privacy (SP)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "754--768"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.1109/sp46214.2022.9833571"
+        }
+      }
+    },
+    {
+      "key": "spracklen2024package",
+      "type": "inproceedings",
+      "fields": {
+        "title": "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs",
+        "author": "Joseph Spracklen and Raveen Wijewickrama and A H M Nazmus Sakib and Anindya Maiti and Bimal Viswanath and Murtuza Jadliwala",
+        "year": "2025",
+        "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen",
+        "eprint": "2406.10279",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "booktitle": "34th USENIX Security Symposium (USENIX Security 25)",
+        "pages": "3687--3706"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen"
+      ],
+      "notes": [],
+      "changes": {
+        "year": {
+          "original": "2024",
+          "selected": "2025"
+        },
+        "booktitle": {
+          "original": "USENIX Security 2025",
+          "selected": "34th USENIX Security Symposium (USENIX Security 25)"
+        },
+        "pages": {
+          "original": null,
+          "selected": "3687--3706"
+        }
+      }
+    },
+    {
+      "key": "zheng2023judging",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+        "author": "Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang and Zhanghao Wu and Yonghao Zhuang and Zi Lin and Zhuohan Li and Dacheng Li and Eric Xing and Hao Zhang and Joseph Gonzalez and Ion Stoica",
+        "year": "2023",
+        "url": "https://doi.org/10.52202/075280-2020",
+        "eprint": "2306.05685",
+        "archiveprefix": "arXiv",
+        "urldate": "2026-12-17",
+        "doi": "10.52202/075280-2020",
+        "booktitle": "Advances in Neural Information Processing Systems 36",
+        "pages": "46595--46623",
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)"
+      },
+      "status": "published",
+      "checked_on": "2026-12-17",
+      "verification": "agent_checked_primary_records; author_signoff_at_assembly",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.52202%2F075280-2020"
+      ],
+      "notes": [],
+      "changes": {
+        "author": {
+          "original": "Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang and Zhanghao Wu and Yonghao Zhuang and Zi Lin and Zhuohan Li and Dacheng Li and Eric P. Xing and Hao Zhang and Joseph E. Gonzalez and Ion Stoica",
+          "selected": "Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang and Zhanghao Wu and Yonghao Zhuang and Zi Lin and Zhuohan Li and Dacheng Li and Eric Xing and Hao Zhang and Joseph Gonzalez and Ion Stoica"
+        },
+        "booktitle": {
+          "original": "NeurIPS 2023 D\\&B",
+          "selected": "Advances in Neural Information Processing Systems 36"
+        },
+        "pages": {
+          "original": null,
+          "selected": "46595--46623"
+        },
+        "doi": {
+          "original": null,
+          "selected": "10.52202/075280-2020"
+        }
+      }
+    }
+  ],
+  "baseline_commit": "1f50329",
+  "branch_integration_base": "a2ccd48",
+  "branch_integrated_on": "2026-12-23"
+}
