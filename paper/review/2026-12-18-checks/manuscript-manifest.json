@@ -1,0 +1,37 @@
+{
+  "confidentiality_review": {
+    "completed": true,
+    "external_services_authorized": false,
+    "policy_checked": true,
+    "verified_by": "Codex: author-request scope and published IEEE author policy; no additional manuscript transfer",
+    "verified_on": "2026-12-18"
+  },
+  "document_id": "fadeev-handoff-20261218",
+  "draft_status": "internal_review",
+  "human_verification": {
+    "completed": false,
+    "verified_by": "",
+    "verified_on": ""
+  },
+  "registries": {
+    "authorship_manifest": "authorship.json",
+    "claim_evidence": "claim-evidence.csv",
+    "consistency_manifest": "consistency.json",
+    "reporting_coverage": "reporting_coverage.json",
+    "source_manifest": "source-manifest.json"
+  },
+  "reporting_guidelines": [],
+  "required_statements": {
+    "ai_disclosure": "draft",
+    "author_contributions": "not_applicable",
+    "code_availability": "not_applicable",
+    "conflicts": "not_applicable",
+    "consent": "not_applicable",
+    "data_availability": "not_applicable",
+    "ethics": "not_applicable",
+    "funding": "not_applicable"
+  },
+  "schema_version": "1.0",
+  "study_design": "controlled_security_benchmark",
+  "submission_ready": false
+}

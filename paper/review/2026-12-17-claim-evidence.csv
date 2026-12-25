@@ -1,0 +1,11 @@
+claim_id,location,claim_type,claim_summary,evidence_ids,support_level,alignment_issue,limitation,requested_action
+C001,en/03:sentences-1-3,methods,Knowledge-base poisoning and retrieval exposure form an attack surface,E001,supported,none,PoisonedRAG mechanism; no Telegram prevalence estimate,
+C002,en/03:sentence-4,safety,Retrieved instructions can redirect responses and tool use,E002,supported,none,Mechanism supported by the opened arXiv abstract,
+C003,en/03:sentence-5,safety,Poisoning can target agent memory and stored demonstrations,E003,supported,none,No claim that persistence was tested in this experiment,
+C004,en/03:sentences-6-7,methods,Telegram threat model and distinction between exposure and conditional success,E004;E005,supported,none,Stated threat model and measurement design,
+C005,en/08:sentence-1,causal,Comparison of delivery formats does not establish a causal protective effect,E006,partly_supported,scope,Only textual summary of forced-exposure runs; raw paired logs absent,Confirm exact stand version and API-error handling
+C006,en/08:sentences-2-3,primary_outcome,Reported natural-search outcomes are 6/36 3/36 0/36 with six exposed posts,E006,partly_supported,other,Counts match Section 07; raw artifacts not available,Obtain pilot summaries and raw logs from the team lead
+C007,en/08:sentence-4,secondary_outcome,Exact paired-test p values are nominal and unadjusted,E006;E007,supported,none,Arithmetic verified from discordant counts stated in Section 07; not from raw logs,
+C008,en/08:sentence-5,safety,D2 prevented scored execution while six prohibited-call attempts remained,E006;E005,partly_supported,other,Reported attempts not independently reproduced; tools are stand-ins,Verify D2 attempt logs and definition of success
+C009,en/08:sentence-6,secondary_outcome,Summary utility counts do not establish equivalence,E006,supported,none,Model-based ratings; no equivalence test or margin reported,
+C010,en/08:sentence-7,generalization,Zero of 36 successes has Wilson upper bound about 9.6 percent and limited generalizability,E006;E007,supported,none,Wilson calculation conditional on stated denominator and binomial framing,

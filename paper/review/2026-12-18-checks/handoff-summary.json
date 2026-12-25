@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-18",
+  "handoff_ready": true,
+  "whole_paper_submission_ready": false,
+  "original_tracked_files_changed": [],
+  "skills": {
+    "scientific-writing": "2.3",
+    "citation-management": "2.3",
+    "peer-review": "2.4"
+  },
+  "formal_external_peer_review_intake_passed": false,
+  "scope": "Author-requested preparation and internal assessment; not independent conference peer review",
+  "sections": {
+    "03-attacks-on-rag.md": {
+      "words": 139,
+      "sentences": 7,
+      "paragraphs": 1,
+      "sha256": "92680fc2518866ccf591d3ac4cee0c107192fad38e531fdce5d042e1d1ebc15b"
+    },
+    "08-discussion-rag.md": {
+      "words": 189,
+      "sentences": 8,
+      "paragraphs": 1,
+      "sha256": "bf4b242a59554c5eeefe6e9474b1ef41514c260d225d5d9bf17ae1e3cb69e4cd"
+    }
+  },
+  "bibliography": {
+    "common_records": 61,
+    "published_records": 45,
+    "verified_preprints": 12,
+    "technical_reports": 1,
+    "web_resources": 3,
+    "common_errors": 0,
+    "common_advisories": 10,
+    "english_records": 3,
+    "english_errors": 0,
+    "english_advisories": 0
+  },
+  "study_level_limitations": [
+    "pilot artifacts not available",
+    "early-run denominator and API exclusions need team reconciliation",
+    "multiplicity plan not available",
+    "full English paper not assembled"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "entry": "yao2022react",
+    "field": "pages",
+    "disposition": "Online ICLR paper; selected official/author record does not provide global pagination.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "wang2023a",
+    "field": "pages",
+    "disposition": "Article number 186345 is recorded in eid; pages are not substituted for an article number.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "mudarova2024",
+    "field": "doi",
+    "disposition": "No DOI stated in the checked journal record; the official URL, year, volume, issue and pages identify the work. No DOI invented.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "evgrafov2026",
+    "field": "doi",
+    "disposition": "No DOI stated in the checked journal record; the official URL, year, volume, issue and pages identify the work. No DOI invented.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "perez2022ignore",
+    "field": "pages",
+    "disposition": "Online workshop paper; no global pagination confirmed.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "maloyan2026sleeper",
+    "field": "doi",
+    "disposition": "No DOI stated in the checked journal record; the official URL, year, volume, issue and pages identify the work. No DOI invented.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "wu2024isolategpt",
+    "field": "pages",
+    "disposition": "Online NDSS paper identified by DOI; global proceedings pagination not provided in the checked record.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "namiot2025agents",
+    "field": "doi",
+    "disposition": "No DOI stated in the checked journal record; the official URL, year, volume, issue and pages identify the work. No DOI invented.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "krokhin2025",
+    "field": "volume",
+    "disposition": "The journal record uses issue 2 and pages 44–62 without a volume.",
+    "blocking_for_handoff": false
+  },
+  {
+    "entry": "costa2025securing",
+    "field": "pages",
+    "disposition": "NeurIPS 2026 confirmed by the author institution; pagination is not supplied in that record.",
+    "blocking_for_handoff": false
+  }
+]

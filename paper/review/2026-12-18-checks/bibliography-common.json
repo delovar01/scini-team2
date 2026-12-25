@@ -1,0 +1,88 @@
+{
+  "filepath": "sources/references-reviewed.bib",
+  "total_entries": 61,
+  "valid_entries": 61,
+  "errors": [],
+  "warnings": [
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry yao2022react: Missing recommended field \"pages\"",
+      "entry": "yao2022react"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry wang2023a: Missing recommended field \"pages\"",
+      "entry": "wang2023a"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "doi",
+      "severity": "medium",
+      "message": "Entry mudarova2024: Missing recommended field \"doi\"",
+      "entry": "mudarova2024"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "doi",
+      "severity": "medium",
+      "message": "Entry evgrafov2026: Missing recommended field \"doi\"",
+      "entry": "evgrafov2026"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry perez2022ignore: Missing recommended field \"pages\"",
+      "entry": "perez2022ignore"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "doi",
+      "severity": "medium",
+      "message": "Entry maloyan2026sleeper: Missing recommended field \"doi\"",
+      "entry": "maloyan2026sleeper"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry wu2024isolategpt: Missing recommended field \"pages\"",
+      "entry": "wu2024isolategpt"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "doi",
+      "severity": "medium",
+      "message": "Entry namiot2025agents: Missing recommended field \"doi\"",
+      "entry": "namiot2025agents"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "volume",
+      "severity": "medium",
+      "message": "Entry krokhin2025: Missing recommended field \"volume\"",
+      "entry": "krokhin2025"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry costa2025securing: Missing recommended field \"pages\"",
+      "entry": "costa2025securing"
+    }
+  ],
+  "duplicates": [],
+  "venue_standard_checked": null,
+  "min_count_checked": null,
+  "manuscript_results": {
+    "checked": false,
+    "manuscript_filepath": null,
+    "cited_keys": [],
+    "missing_keys": [],
+    "unused_keys": []
+  }
+}

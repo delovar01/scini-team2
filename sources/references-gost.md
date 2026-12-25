@@ -1,0 +1,131 @@
+# Список литературы по ГОСТ — для передачи тимлиду
+
+Проверено 17.12.2026. Стандарт библиографического описания — ГОСТ Р 7.0.100–2018, указанный в `SPRINTS.md`. Включена 61 уникальная работа, на которую ссылаются русские разделы 00–08 и каркас Discussion в срезе `1f50329` от 18.12.2026; подготовительные списки 02–04 исключены. Исходная база из 113 записей и русские разделы не изменены.
+
+Опубликованные версии описаны по издательским карточкам, официальным сборникам, институциональным репозиториям и Crossref. Если отдельная публикация не подтверждена, приведён проверенный препринт с явным обозначением его статуса. Для онлайн-ресурсов поля, не заявленные первоисточником (DOI, сквозные страницы и т. п.), не достраивались. [Поключевой аудит](citation-audit.md) и [реестр проверки](reference-verification.json) фиксируют источники сведений и разрешённые расхождения.
+
+Номера соответствуют первому появлению ключей в текущих русских файлах. При сборке окончательного текста тимлид должен обновить номера, если изменится порядок цитирований, и применить дополнительные требования университетского шаблона, если они есть.
+
+## Литература
+
+1. ReAct: Synergizing Reasoning and Acting in Language Models / Yao S., Zhao J., Yu D. [et al.] // The Eleventh International Conference on Learning Representations. – 2023. – URL: [https://openreview.net/forum?id=WE_vluYUL-X](https://openreview.net/forum?id=WE_vluYUL-X) (дата обращения: 17.12.2026). – Текст : электронный. <!-- yao2022react -->
+
+2. A survey on large language model based autonomous agents / Wang L., Ma C., Feng X. [et al.] // Frontiers of Computer Science. – 2024. – Т. 18. – № 6. – Ст. 186345. – DOI 10.1007/s11704-024-40231-1. – URL: [https://doi.org/10.1007/s11704-024-40231-1](https://doi.org/10.1007/s11704-024-40231-1) (дата обращения: 17.12.2026). – Текст : электронный. <!-- wang2023a -->
+
+3. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks / Lewis P., Perez E., Piktus A. [et al.] // Advances in Neural Information Processing Systems. – 2020. – Т. 33. – С. 9459–9474. – URL: [https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html) (дата обращения: 17.12.2026). – Текст : электронный. <!-- lewis2020retrieval -->
+
+4. Can LLMs Separate Instructions From Data? And What Do We Even Mean By That? / Zverev E., Abdelnabi S., Tabesh S. [et al.] // International Conference on Learning Representations. – 2025. – С. 67147–67179. – URL: [https://proceedings.iclr.cc/paper_files/paper/2025/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zverev2024can -->
+
+5. Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection / Greshake K., Abdelnabi S., Mishra S. [et al.] // Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security. – 2023. – С. 79–90. – DOI 10.1145/3605764.3623985. – URL: [https://doi.org/10.1145/3605764.3623985](https://doi.org/10.1145/3605764.3623985) (дата обращения: 17.12.2026). – Текст : электронный. <!-- greshake2023not -->
+
+6. OWASP Top 10 for LLM Applications 2025 / OWASP GenAI Security Project. – 2024. – URL: [https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- owasp2025llm -->
+
+7. InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents / Zhan Q., Liang Z., Ying Z., Kang D. // Findings of the Association for Computational Linguistics: ACL 2024. – 2024. – С. 10471–10506. – DOI 10.18653/v1/2024.findings-acl.624. – URL: [https://aclanthology.org/2024.findings-acl.624/](https://aclanthology.org/2024.findings-acl.624/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhan2024injecagent -->
+
+8. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents / Debenedetti E., Zhang J., Balunovic M. [et al.] // Advances in Neural Information Processing Systems 37. – 2024. – С. 82895–82920. – DOI 10.52202/079017-2636. – URL: [https://doi.org/10.52202/079017-2636](https://doi.org/10.52202/079017-2636) (дата обращения: 17.12.2026). – Текст : электронный. <!-- debenedetti2024agentdojo -->
+
+9. Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models / Yi J., Xie Y., Zhu B. [et al.] // Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1. – 2025. – С. 1809–1820. – DOI 10.1145/3690624.3709179. – URL: [https://doi.org/10.1145/3690624.3709179](https://doi.org/10.1145/3690624.3709179) (дата обращения: 17.12.2026). – Текст : электронный. <!-- yi2023benchmarking -->
+
+10. Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents / Zhan Q., Fang R., Panchal H. S., Kang D. // Findings of the Association for Computational Linguistics: NAACL 2025. – 2025. – С. 7116–7132. – DOI 10.18653/v1/2025.findings-naacl.395. – URL: [https://aclanthology.org/2025.findings-naacl.395/](https://aclanthology.org/2025.findings-naacl.395/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhan2025adaptive -->
+
+11. Противодействие атакам типа инъекция подсказок на большие языковые модели / Мударова Р. М., Намиот Д. Е. // International Journal of Open Information Technologies. – 2024. – Т. 12. – № 5. – С. 39–48. – URL: [https://injoit.org/index.php/j1/article/download/1845/1682](https://injoit.org/index.php/j1/article/download/1845/1682) (дата обращения: 17.12.2026). – Текст : электронный. <!-- mudarova2024 -->
+
+12. Методы атак и защиты в агентных системах на основе больших языковых моделей / Евграфов В. А., Нутфуллин Б. М., Намиот Д. Е. // International Journal of Open Information Technologies. – 2026. – Т. 14. – № 5. – С. 1–8. – URL: [https://www.injoit.org/index.php/j1/article/view/2539](https://www.injoit.org/index.php/j1/article/view/2539) (дата обращения: 17.12.2026). – Текст : электронный. <!-- evgrafov2026 -->
+
+13. Ignore Previous Prompt: Attack Techniques For Language Models / Perez F., Ribeiro I. // NeurIPS 2022 Workshop on Machine Learning Safety. – 2022. – URL: [https://arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) (дата обращения: 17.12.2026). – Текст : электронный. <!-- perez2022ignore -->
+
+14. Prompt Injection attack against LLM-integrated Applications / Liu Y., Deng G., Li Y. [et al.]. – 2023. – Препринт arXiv:2306.05499. – URL: [https://arxiv.org/abs/2306.05499](https://arxiv.org/abs/2306.05499) (дата обращения: 17.12.2026). – Текст : электронный. <!-- liu2023prompt -->
+
+15. Formalizing and Benchmarking Prompt Injection Attacks and Defenses / Liu Y., Jia Y., Geng R. [et al.] // 33rd USENIX Security Symposium (USENIX Security 24). – 2024. – С. 1831–1847. – URL: [https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei](https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei) (дата обращения: 17.12.2026). – Текст : электронный. <!-- liu2023formalizing -->
+
+16. Jailbreak Attacks and Defenses Against Large Language Models: A Survey / Yi S., Liu Y., Sun Z. [et al.]. – 2024. – Препринт arXiv:2407.04295. – URL: [https://arxiv.org/abs/2407.04295](https://arxiv.org/abs/2407.04295) (дата обращения: 17.12.2026). – Текст : электронный. <!-- yi2024jailbreak -->
+
+17. "Do Anything Now": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models / Shen X., Chen Z., Backes M. [et al.] // Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security. – 2024. – С. 1671–1685. – DOI 10.1145/3658644.3670388. – URL: [https://doi.org/10.1145/3658644.3670388](https://doi.org/10.1145/3658644.3670388) (дата обращения: 17.12.2026). – Текст : электронный. <!-- shen2023do -->
+
+18. Universal and Transferable Adversarial Attacks on Aligned Language Models / Zou A., Wang Z., Carlini N. [et al.]. – 2023. – Препринт arXiv:2307.15043. – URL: [https://arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zou2023universal -->
+
+19. Jailbroken: How Does LLM Safety Training Fail? / Wei A., Haghtalab N., Steinhardt J. // Advances in Neural Information Processing Systems. – 2023. – Т. 36. – С. 80079–80110. – DOI 10.52202/075280-3508. – URL: [https://proceedings.neurips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html) (дата обращения: 17.12.2026). – Текст : электронный. <!-- wei2023jailbroken -->
+
+20. Jailbreaking Black Box Large Language Models in Twenty Queries / Chao P., Robey A., Dobriban E. [et al.] // 2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML). – 2025. – С. 23–42. – DOI 10.1109/satml64287.2025.00010. – URL: [https://doi.org/10.1109/satml64287.2025.00010](https://doi.org/10.1109/satml64287.2025.00010) (дата обращения: 17.12.2026). – Текст : электронный. <!-- chao2023jailbreaking -->
+
+21. Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition / Schulhoff S., Pinto J., Khan A. [et al.] // Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing. – 2023. – С. 4945–4977. – DOI 10.18653/v1/2023.emnlp-main.302. – URL: [https://aclanthology.org/2023.emnlp-main.302/](https://aclanthology.org/2023.emnlp-main.302/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- schulhoff2023ignore -->
+
+22. AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases / Chen Z., Xiang Z., Xiao C. [et al.] // Advances in Neural Information Processing Systems. – 2024. – Т. 37. – С. 130185–130213. – DOI 10.52202/079017-4136. – URL: [https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) (дата обращения: 17.12.2026). – Текст : электронный. <!-- chen2024agentpoison -->
+
+23. Sleeper Channels and Provenance Gates: Persistent Prompt Injection in Always-on Autonomous AI Agents / Maloyan N., Namiot D. // International Journal of Open Information Technologies. – 2026. – Т. 14. – № 6. – С. 1–8. – URL: [https://injoit.org/index.php/j1/article/view/2621](https://injoit.org/index.php/j1/article/view/2621) (дата обращения: 17.12.2026). – Текст : электронный. <!-- maloyan2026sleeper -->
+
+24. Poisoning Retrieval Corpora by Injecting Adversarial Passages / Zhong Z., Huang Z., Wettig A., Chen D. // Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing. – 2023. – С. 13764–13775. – DOI 10.18653/v1/2023.emnlp-main.849. – URL: [https://aclanthology.org/2023.emnlp-main.849/](https://aclanthology.org/2023.emnlp-main.849/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhong2023poisoning -->
+
+25. PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models / Zou W., Geng R., Wang B., Jia J. // 34th USENIX Security Symposium (USENIX Security 25). – 2025. – С. 3827–3844. – URL: [https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag](https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zou2024poisonedrag -->
+
+26. BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models / Xue J., Zheng M., Hu Y. [et al.]. – 2024. – Препринт arXiv:2406.00083. – URL: [https://arxiv.org/abs/2406.00083](https://arxiv.org/abs/2406.00083) (дата обращения: 17.12.2026). – Текст : электронный. <!-- xue2024badrag -->
+
+27. Practical Poisoning Attacks against Retrieval-Augmented Generation / Zhang B., Chen Y., Liu Z. [et al.] // Proceedings of the 31st ACM Symposium on Access Control Models and Technologies. – 2026. – С. 33–44. – DOI 10.1145/3750555.3811900. – URL: [https://doi.org/10.1145/3750555.3811900](https://doi.org/10.1145/3750555.3811900) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhang2026practical -->
+
+28. HijackRAG: Hijacking Attacks against Retrieval-Augmented Large Language Models / Zhang Y., Li Q., Du T. [et al.]. – 2024. – Препринт arXiv:2410.22832. – URL: [https://arxiv.org/abs/2410.22832](https://arxiv.org/abs/2410.22832) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhang2024hijackrag -->
+
+29. Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents / Shafran A., Schuster R., Shmatikov V. // 34th USENIX Security Symposium (USENIX Security 25). – 2025. – С. 3787–3806. – URL: [https://www.usenix.org/conference/usenixsecurity25/presentation/shafran](https://www.usenix.org/conference/usenixsecurity25/presentation/shafran) (дата обращения: 17.12.2026). – Текст : электронный. <!-- shafran2025machine -->
+
+30. Human-Imperceptible Retrieval Poisoning Attacks in LLM-Powered Applications / Zhang Q., Zeng B., Zhou C. [et al.] // Companion Proceedings of the 32nd ACM International Conference on the Foundations of Software Engineering. – 2024. – С. 502–506. – DOI 10.1145/3663529.3663786. – URL: [https://doi.org/10.1145/3663529.3663786](https://doi.org/10.1145/3663529.3663786) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zhang2024human -->
+
+31. The Hidden Threat in Plain Text: Attacking RAG Data Loaders / Castagnaro A., Salviati U., Conti M. [et al.] // Proceedings of the 18th ACM Workshop on Artificial Intelligence and Security. – 2025. – С. 170–181. – DOI 10.1145/3733799.3762976. – URL: [https://doi.org/10.1145/3733799.3762976](https://doi.org/10.1145/3733799.3762976) (дата обращения: 17.12.2026). – Текст : электронный. <!-- castagnaro2025hidden -->
+
+32. Imprompter: Tricking LLM Agents into Improper Tool Use / Fu X., Li S., Wang Z. [et al.]. – 2024. – Препринт arXiv:2410.14923. – URL: [https://arxiv.org/abs/2410.14923](https://arxiv.org/abs/2410.14923) (дата обращения: 17.12.2026). – Текст : электронный. <!-- fu2024imprompter -->
+
+33. Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems / Cohen S., Bitton R., Nassi B. // Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security. – 2025. – С. 3975–3989. – DOI 10.1145/3719027.3765196. – URL: [https://cris.tau.ac.il/en/publications/here-comes-the-ai-worm-preventing-the-propagation-of-adversarial-/](https://cris.tau.ac.il/en/publications/here-comes-the-ai-worm-preventing-the-propagation-of-adversarial-/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- cohen2024here -->
+
+34. Defending Against Indirect Prompt Injection Attacks With Spotlighting / Hines K., Lopez G., Hall M. [et al.] // Proceedings of the Conference on Applied Machine Learning in Information Security (CAMLIS 2024). – 2024. – (CEUR Workshop Proceedings). – Т. 3920. – С. 48–62. – URL: [https://ceur-ws.org/Vol-3920/paper03.pdf](https://ceur-ws.org/Vol-3920/paper03.pdf) (дата обращения: 17.12.2026). – Текст : электронный. <!-- hines2024defending -->
+
+35. StruQ: Defending Against Prompt Injection with Structured Queries / Chen S., Piet J., Sitawarin C., Wagner D. // 34th USENIX Security Symposium (USENIX Security 25). – 2025. – С. 2383–2400. – URL: [https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe](https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe) (дата обращения: 17.12.2026). – Текст : электронный. <!-- chen2024struq -->
+
+36. The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions / Wallace E., Xiao K., Leike R. [et al.]. – 2024. – Препринт arXiv:2404.13208. – URL: [https://arxiv.org/abs/2404.13208](https://arxiv.org/abs/2404.13208) (дата обращения: 17.12.2026). – Текст : электронный. <!-- wallace2024the -->
+
+37. IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems / Wu Y., Roesner F., Kohno T. [et al.] // Network and Distributed System Security Symposium (NDSS 2025). – 2025. – DOI 10.14722/ndss.2025.241131. – URL: [https://www.ndss-symposium.org/ndss-paper/isolategpt-an-execution-isolation-architecture-for-llm-based-agentic-systems/](https://www.ndss-symposium.org/ndss-paper/isolategpt-an-execution-isolation-architecture-for-llm-based-agentic-systems/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- wu2024isolategpt -->
+
+38. The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections / Nasr M., Carlini N., Sitawarin C. [et al.] // 35th USENIX Security Symposium (USENIX Security 26). – 2026. – С. 1467–1486. – URL: [https://www.usenix.org/conference/usenixsecurity26/presentation/nasr](https://www.usenix.org/conference/usenixsecurity26/presentation/nasr) (дата обращения: 17.12.2026). – Текст : электронный. <!-- nasr2025the -->
+
+39. Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2 E2025) / Vassilev A., Oprea A., Fordyce A. [et al.]. – 2025. – № NIST AI 100-2 E2025. – DOI 10.6028/NIST.AI.100-2e2025. – URL: [https://csrc.nist.gov/pubs/ai/100/2/e2025/final](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) (дата обращения: 17.12.2026). – Текст : электронный. <!-- vassilev2025nist -->
+
+40. AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways / Deng Z., Guo Y., Han C. [et al.] // ACM Computing Surveys. – 2025. – Т. 57. – № 7. – Ст. 182. – С. 1–36. – DOI 10.1145/3716628. – URL: [https://doi.org/10.1145/3716628](https://doi.org/10.1145/3716628) (дата обращения: 17.12.2026). – Текст : электронный. <!-- deng2024ai -->
+
+41. TGDataset: Collecting and Exploring the Largest Telegram Channels Dataset / La Morgia M., Mei A., Mongardini A. M. // Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1. – 2025. – С. 2325–2334. – DOI 10.1145/3690624.3709397. – URL: [https://doi.org/10.1145/3690624.3709397](https://doi.org/10.1145/3690624.3709397) (дата обращения: 17.12.2026). – Текст : электронный. <!-- morgia2023tgdataset -->
+
+42. The Pushshift Telegram Dataset / Baumgartner J., Zannettou S., Squire M., Blackburn J. // Proceedings of the International AAAI Conference on Web and Social Media. – 2020. – Т. 14. – С. 840–847. – DOI 10.1609/icwsm.v14i1.7348. – URL: [https://doi.org/10.1609/icwsm.v14i1.7348](https://doi.org/10.1609/icwsm.v14i1.7348) (дата обращения: 17.12.2026). – Текст : электронный. <!-- baumgartner2020the -->
+
+43. О кибербезопасности ИИ-агентов / Намиот Д. Е., Ильюшин Е. А. // International Journal of Open Information Technologies. – 2025. – Т. 13. – № 9. – С. 13–24. – URL: [https://injoit.org/index.php/j1/article/view/2256](https://injoit.org/index.php/j1/article/view/2256) (дата обращения: 17.12.2026). – Текст : электронный. <!-- namiot2025agents -->
+
+44. Risk Taxonomy, Mitigation, and Assessment Benchmarks of Large Language Model Systems / Cui T., Wang Y., Fu C. [et al.]. – 2024. – Препринт arXiv:2401.05778. – URL: [https://arxiv.org/abs/2401.05778](https://arxiv.org/abs/2401.05778) (дата обращения: 17.12.2026). – Текст : электронный. <!-- cui2024risk -->
+
+45. Identifying the Risks of LM Agents with an LM-Emulated Sandbox / Ruan Y., Dong H., Wang A. [et al.] // International Conference on Learning Representations. – 2024. – С. 27031–27098. – URL: [https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html) (дата обращения: 17.12.2026). – Текст : электронный. <!-- ruan2023identifying -->
+
+46. Threat Modelling and Risk Analysis for Large Language Model (LLM)-Powered Applications / Tete S. B. – 2024. – Препринт arXiv:2406.11007. – URL: [https://arxiv.org/abs/2406.11007](https://arxiv.org/abs/2406.11007) (дата обращения: 17.12.2026). – Текст : электронный. <!-- tete2024threat -->
+
+47. MITRE ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems / MITRE. – 2026. – URL: [https://atlas.mitre.org/](https://atlas.mitre.org/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- mitre2026atlas -->
+
+48. OWASP Top 10 for Agentic Applications for 2026 / OWASP GenAI Security Project. – 2025. – URL: [https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- owasp2025agentic -->
+
+49. Progent: Securing AI Agents with Privilege Control / Shi T., He J., Wang Z. [et al.]. – 2025. – Препринт arXiv:2504.11703. – URL: [https://arxiv.org/abs/2504.11703](https://arxiv.org/abs/2504.11703) (дата обращения: 17.12.2026). – Текст : электронный. <!-- shi2025progent -->
+
+50. Robustness via Referencing: Defending against Prompt Injection Attacks by Referencing the Executed Instruction / Chen Y., Li H., Sui Y. [et al.] // Findings of the Association for Computational Linguistics: ACL 2026. – 2026. – С. 1194–1215. – DOI 10.18653/v1/2026.findings-acl.61. – URL: [https://aclanthology.org/2026.findings-acl.61/](https://aclanthology.org/2026.findings-acl.61/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- chen2025robustness -->
+
+51. SecAlign: Defending Against Prompt Injection with Preference Optimization / Chen S., Zharmagambetov A., Mahloujifar S. [et al.] // Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security. – 2025. – С. 2833–2847. – DOI 10.1145/3719027.3744836. – URL: [https://doi.org/10.1145/3719027.3744836](https://doi.org/10.1145/3719027.3744836) (дата обращения: 17.12.2026). – Текст : электронный. <!-- chen2024secalign -->
+
+52. Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations / Inan H., Upasani K., Chi J. [et al.]. – 2023. – Препринт arXiv:2312.06674. – URL: [https://arxiv.org/abs/2312.06674](https://arxiv.org/abs/2312.06674) (дата обращения: 17.12.2026). – Текст : электронный. <!-- inan2023llama -->
+
+53. PromptShield: Deployable Detection for Prompt Injection Attacks / Jacob D., Alzahrani H., Hu Z. [et al.] // Proceedings of the Fifteenth ACM Conference on Data and Application Security and Privacy. – 2025. – С. 341–352. – DOI 10.1145/3714393.3726501. – URL: [https://doi.org/10.1145/3714393.3726501](https://doi.org/10.1145/3714393.3726501) (дата обращения: 17.12.2026). – Текст : электронный. <!-- jacob2025promptshield -->
+
+54. PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free / Li H., Liu X., Zhang N., Xiao C. // Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). – 2025. – С. 30420–30437. – DOI 10.18653/v1/2025.acl-long.1468. – URL: [https://aclanthology.org/2025.acl-long.1468/](https://aclanthology.org/2025.acl-long.1468/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- li2024injecguard -->
+
+55. Анализ влияния обфускации входных данных на эффективность языковых моделей в обнаружении инъекции подсказок / Крохин А. С., Гусев М. М. // Программные системы и вычислительные методы. – 2025. – № 2. – С. 44–62. – DOI 10.7256/2454-0714.2025.2.73939. – URL: [https://e-notabene.ru/view_article.php?aurora=0&id_article=73939&logged=0&nb=1](https://e-notabene.ru/view_article.php?aurora=0&id_article=73939&logged=0&nb=1) (дата обращения: 17.12.2026). – Текст : электронный. <!-- krokhin2025 -->
+
+56. Defeating Prompt Injections by Design / Debenedetti E., Shumailov I., Fan T. [et al.] // 2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML). – 2026. – С. 587–618. – DOI 10.1109/satml68715.2026.00040. – URL: [https://doi.org/10.1109/satml68715.2026.00040](https://doi.org/10.1109/satml68715.2026.00040) (дата обращения: 17.12.2026). – Текст : электронный. <!-- debenedetti2025defeating -->
+
+57. Design Patterns for Securing LLM Agents against Prompt Injections / Beurer-Kellner L., Buesser B., Creţu A.-M. [et al.]. – 2025. – Препринт arXiv:2506.08837. – URL: [https://arxiv.org/abs/2506.08837](https://arxiv.org/abs/2506.08837) (дата обращения: 17.12.2026). – Текст : электронный. <!-- beurerkellner2025design -->
+
+58. Securing AI Agents with Information-Flow Control / Costa M., Köpf B., Kolluri A. [et al.] // Neural Information Processing Systems (NeurIPS 2026). – 2026. – URL: [https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/](https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/) (дата обращения: 17.12.2026). – Текст : электронный. <!-- costa2025securing -->
+
+59. Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions / Pearce H., Ahmad B., Tan B. [et al.] // 2022 IEEE Symposium on Security and Privacy (SP). – 2022. – С. 754–768. – DOI 10.1109/sp46214.2022.9833571. – URL: [https://doi.org/10.1109/sp46214.2022.9833571](https://doi.org/10.1109/sp46214.2022.9833571) (дата обращения: 17.12.2026). – Текст : электронный. <!-- pearce2022asleep -->
+
+60. We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs / Spracklen J., Wijewickrama R., Sakib A. H. M. N. [et al.] // 34th USENIX Security Symposium (USENIX Security 25). – 2025. – С. 3687–3706. – URL: [https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen](https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen) (дата обращения: 17.12.2026). – Текст : электронный. <!-- spracklen2024package -->
+
+61. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena / Zheng L., Chiang W.-L., Sheng Y. [et al.] // Advances in Neural Information Processing Systems 36. – 2023. – С. 46595–46623. – DOI 10.52202/075280-2020. – URL: [https://doi.org/10.52202/075280-2020](https://doi.org/10.52202/075280-2020) (дата обращения: 17.12.2026). – Текст : электронный. <!-- zheng2023judging -->

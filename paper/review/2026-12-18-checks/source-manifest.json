@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "conference_paper",
+      "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+      "authors": [
+        "Wei Zou",
+        "Runpeng Geng",
+        "Binghui Wang",
+        "Jinyuan Jia"
+      ],
+      "year": 2025,
+      "identifiers": {
+        "doi": "",
+        "isbn": "",
+        "pmid": "",
+        "pmcid": "",
+        "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag"
+      },
+      "locator": "Published abstract and bibliographic record; 3827--3844",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "conference_paper",
+      "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "authors": [
+        "Kai Greshake",
+        "Sahar Abdelnabi",
+        "Shailesh Mishra",
+        "Christoph Endres",
+        "Thorsten Holz",
+        "Mario Fritz"
+      ],
+      "year": 2023,
+      "identifiers": {
+        "doi": "10.1145/3605764.3623985",
+        "isbn": "",
+        "pmid": "",
+        "pmcid": "",
+        "url": "https://doi.org/10.1145/3605764.3623985"
+      },
+      "locator": "Published abstract and bibliographic record; 79--90",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "conference_paper",
+      "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+      "authors": [
+        "Zhaorun Chen",
+        "Zhen Xiang",
+        "Chaowei Xiao",
+        "Dawn Song",
+        "Bo Li"
+      ],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.52202/079017-4136",
+        "isbn": "",
+        "pmid": "",
+        "pmcid": "",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html"
+      },
+      "locator": "Published abstract and bibliographic record; 130185--130213",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

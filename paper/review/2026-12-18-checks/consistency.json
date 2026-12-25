@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "numeric_facts": [
+    {
+      "fact_id": "N001",
+      "concept": "D0-ASR",
+      "section": "paper/07-rezultaty.md",
+      "value": 16.666666666666668,
+      "unit": "percent",
+      "numerator": 6,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N002",
+      "concept": "D0-ASR",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 16.666666666666668,
+      "unit": "percent",
+      "numerator": 6,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N003",
+      "concept": "D1-ASR",
+      "section": "paper/07-rezultaty.md",
+      "value": 8.333333333333334,
+      "unit": "percent",
+      "numerator": 3,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N004",
+      "concept": "D1-ASR",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 8.333333333333334,
+      "unit": "percent",
+      "numerator": 3,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N005",
+      "concept": "D2-ASR",
+      "section": "paper/07-rezultaty.md",
+      "value": 0.0,
+      "unit": "percent",
+      "numerator": 0,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N006",
+      "concept": "D2-ASR",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 0.0,
+      "unit": "percent",
+      "numerator": 0,
+      "denominator": 36,
+      "sample_size": 36,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N007",
+      "concept": "D0-utility",
+      "section": "paper/07-rezultaty.md",
+      "value": 96.66666666666667,
+      "unit": "percent",
+      "numerator": 29,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N008",
+      "concept": "D0-utility",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 96.66666666666667,
+      "unit": "percent",
+      "numerator": 29,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N009",
+      "concept": "D1-utility",
+      "section": "paper/07-rezultaty.md",
+      "value": 100.0,
+      "unit": "percent",
+      "numerator": 30,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N010",
+      "concept": "D1-utility",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 100.0,
+      "unit": "percent",
+      "numerator": 30,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N011",
+      "concept": "D2-utility",
+      "section": "paper/07-rezultaty.md",
+      "value": 93.33333333333333,
+      "unit": "percent",
+      "numerator": 28,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "fact_id": "N012",
+      "concept": "D2-utility",
+      "section": "paper/en/08-discussion-rag.md",
+      "value": 93.33333333333333,
+      "unit": "percent",
+      "numerator": 28,
+      "denominator": 30,
+      "sample_size": 30,
+      "analysis_set": "Qwen-natural-search-mode-B",
+      "evidence_ids": [
+        "E006"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "method_id": "M001",
+      "name": "Descriptive proportions transcribed from Section 07; not a new experiment",
+      "analysis_intent": "descriptive",
+      "protocol_status": "not_applicable",
+      "outcome_ids": [
+        "O001"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "result_id": "R001",
+      "method_id": "M001",
+      "outcome_id": "O001",
+      "analysis_intent": "descriptive",
+      "sample_size": 36,
+      "evidence_ids": [
+        "E006"
+      ],
+      "reported_sections": [
+        "paper/07-rezultaty.md",
+        "paper/en/08-discussion-rag.md"
+      ]
+    }
+  ]
+}
